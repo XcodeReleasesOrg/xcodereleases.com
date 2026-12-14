@@ -1,5 +1,105 @@
 [
   {
+    "_dateOrder" : 20261214,
+    "_swiftOrder" : 6004004,
+    "_versionOrder" : 27003000999,
+    "checksums" : {
+      "sha1" : "fcff971a9c3737d807eca5d1ee96dca1606b2544"
+    },
+    "compilers" : {
+      "clang" : [
+        {
+          "build" : "2100.5.3.3",
+          "number" : "21.0.0",
+          "release" : {
+            "release" : true
+          }
+        }
+      ],
+      "swift" : [
+        {
+          "build" : "6.4.4.3.6",
+          "number" : "6.4.4",
+          "release" : {
+            "release" : true
+          }
+        }
+      ]
+    },
+    "date" : {
+      "day" : 14,
+      "month" : 12,
+      "year" : 2026
+    },
+    "links" : {
+      "download" : {
+        "architectures" : [
+          "arm64"
+        ],
+        "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_27.3/Xcode_27.3.xip"
+      },
+      "notes" : {
+        "url" : "https://developer.apple.com/documentation/xcode-release-notes/xcode-27_3-release-notes"
+      }
+    },
+    "name" : "Xcode",
+    "requires" : "26.6",
+    "sdks" : {
+      "iOS" : [
+        {
+          "build" : "24C60",
+          "number" : "27.3",
+          "release" : {
+            "release" : true
+          }
+        }
+      ],
+      "macOS" : [
+        {
+          "build" : "26C57",
+          "number" : "27.3",
+          "release" : {
+            "release" : true
+          }
+        }
+      ],
+      "tvOS" : [
+        {
+          "build" : "24K308",
+          "number" : "27.3",
+          "release" : {
+            "release" : true
+          }
+        }
+      ],
+      "visionOS" : [
+        {
+          "build" : "24N308",
+          "number" : "27.3",
+          "release" : {
+            "release" : true
+          }
+        }
+      ],
+      "watchOS" : [
+        {
+          "build" : "24S306",
+          "number" : "27.3",
+          "release" : {
+            "release" : true
+          }
+        }
+      ]
+    },
+    "version" : {
+      "build" : "27C47",
+      "number" : "27.3",
+      "release" : {
+        "release" : true
+      }
+    }
+  },
+  {
     "_dateOrder" : 20261207,
     "_swiftOrder" : 6004004,
     "_versionOrder" : 27003000901,
