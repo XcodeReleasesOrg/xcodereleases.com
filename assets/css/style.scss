@@ -491,6 +491,13 @@ code {
   }
 }
 
+.column-extras {
+  grid-template-columns: minmax(0, 1fr);
+  margin-top: .75rem;
+  padding-top: .75rem;
+  border-top: 1px solid var(--border);
+}
+
 // ---- Release table ----
 
 .table-scroll { overflow-x: auto; }
@@ -526,6 +533,21 @@ code {
   }
 
   li + li { margin-top: .25rem; }
+
+  &:not(.show-builds) {
+    .build-number { display: none; }
+    li[title] { white-space: nowrap; }
+  }
+
+  // Swift build numbers can be long, so they get their own line in smaller text.
+  &.show-builds [data-column="swift"] { padding-right: .25rem; }
+
+  &.show-builds [data-column="swift"] div {
+    min-width: 5.25rem;
+    overflow-wrap: anywhere;
+
+    .build-number { display: block; font-size: .75rem; }
+  }
 
   .version { font-size: 1rem; font-weight: 600; }
   .product { margin-top: .25rem; color: var(--muted); font-size: .75rem; }

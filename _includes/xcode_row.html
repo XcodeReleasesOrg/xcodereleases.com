@@ -21,7 +21,7 @@
   <td data-column="requires">{{ release.requires }}</td>
   <td data-column="swift">
     {%- for swift in release.compilers.swift -%}
-    <div title="Swift {{ swift.number }} ({{ swift.build }})">{{ swift.number }}</div>
+    <div title="Swift {{ swift.number }} ({{ swift.build }})">{{ swift.number }}{% if swift.build %}<span class="build-number"> ({{ swift.build }})</span>{% endif %}</div>
     {%- endfor -%}
   </td>
   <td data-column="sdks">

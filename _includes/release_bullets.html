@@ -1,6 +1,12 @@
-{%- assign label = include.label -%}
-{%- if include.releases -%}
-  {%- for release in include.releases -%}
-    <li>{% include release_name.html release=release label=label %}</li>
-  {%- endfor -%}
-{%- endif -%}
+{%- comment -%}
+  When there's both a version and a build number, the build is in the tooltip, and is only shown
+  inline when the table has the show-builds class. It stays in the page so search can find it.
+{%- endcomment -%}
+{%- for release in include.releases -%}
+  {%- capture name -%}{% include release_name.html release=release label=include.label %}{%- endcapture -%}
+  {%- if release.number and release.build -%}
+    <li title="{{ name }}">{{ include.label }} {{ release.number }}<span class="build-number"> ({{ release.build }})</span></li>
+  {%- else -%}
+    <li>{{ name }}</li>
+  {%- endif -%}
+{%- endfor -%}

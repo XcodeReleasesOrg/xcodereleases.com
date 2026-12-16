@@ -4,11 +4,12 @@
 //   ?q=      search terms; every term must match, and "quoted phrases" are kept together
 //   ?scope=  "release" or "beta"
 //   ?major=  a major version, e.g. "26"
-// Column choices are a per-browser preference, so they live in localStorage instead.
+// Column and build number choices are per-browser preferences, so they live in localStorage instead.
 (function () {
   "use strict";
 
   const COLUMN_STORAGE_KEY = "xr:hidden-columns";
+  const BUILDS_STORAGE_KEY = "xr:show-builds";
 
   const searchField = document.getElementById("filter-text");
   const resultCount = document.getElementById("result-count");
@@ -122,21 +123,27 @@
   const table = document.getElementById("xcodes");
   const columnMenu = document.getElementById("column-menu");
   const columnToggles = Array.from(document.querySelectorAll("[data-column-toggle]"));
+  const buildsToggle = document.getElementById("builds-toggle");
 
   function applyColumns() {
     columnToggles.forEach(function (toggle) {
       table.classList.toggle("hide-" + toggle.dataset.columnToggle, !toggle.checked);
     });
+    table.classList.toggle("show-builds", buildsToggle.checked);
   }
 
   function saveColumns() {
     const hidden = columnToggles
       .filter(function (toggle) { return !toggle.checked; })
       .map(function (toggle) { return toggle.dataset.columnToggle; });
-    try { localStorage.setItem(COLUMN_STORAGE_KEY, JSON.stringify(hidden)); } catch (e) {}
+    try {
+      localStorage.setItem(COLUMN_STORAGE_KEY, JSON.stringify(hidden));
+      localStorage.setItem(BUILDS_STORAGE_KEY, String(buildsToggle.checked));
+    } catch (e) {}
   }
 
   try {
+    buildsToggle.checked = localStorage.getItem(BUILDS_STORAGE_KEY) === "true";
     const hidden = JSON.parse(localStorage.getItem(COLUMN_STORAGE_KEY)) || [];
     columnToggles.forEach(function (toggle) {
       toggle.checked = !hidden.includes(toggle.dataset.columnToggle);
@@ -144,7 +151,7 @@
   } catch (e) {}
   applyColumns();
 
-  columnToggles.forEach(function (toggle) {
+  columnToggles.concat(buildsToggle).forEach(function (toggle) {
     toggle.addEventListener("change", function () {
       applyColumns();
       saveColumns();
@@ -153,6 +160,7 @@
 
   document.getElementById("column-reset").addEventListener("click", function () {
     columnToggles.forEach(function (toggle) { toggle.checked = true; });
+    buildsToggle.checked = false;
     applyColumns();
     saveColumns();
   });
