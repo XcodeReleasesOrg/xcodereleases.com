@@ -1,53 +1,60 @@
-{% assign release = include.release %}
-
-{% assign months = ",Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec" | split: ',' %}
-{% assign class = "release" %}
-{% if release.version.release.gm == nil and release.version.release.release == nil %}
-  {% assign class = "beta" %}
-{% endif %}
-  
-{% assign betaLabel = "" %}
-{% if release.version.release.gmSeed %}
-  {% assign betaLabel = "GM Seed " | append: release.version.release.gmSeed %}
-{% elsif release.version.release.release %}
-  {% assign betaLabel = "Release" %}
-{% elsif release.version.release.rc %}
-  {% assign betaLabel = "RC " | append: release.version.release.rc %}
-{% elsif release.version.release.beta %}
-  {% assign betaLabel = "Beta " | append: release.version.release.beta %}
-{% elsif release.version.release.dp %}
-  {% assign betaLabel = "DP " | append: release.version.release.dp %}
-{% else %}
-  {% assign betaLabel = "GM" %}
-{% endif %}
-<tr class="xcode {{ class }}">
-  <td class="name">{{ release.name }} {{ release.version.number }}</td>
-  <td class="release">{{ betaLabel }}</td>
-  <td class="build">{{ release.version.build }}</td>
-  <td class="date">{{ release.date.day }} {{ months[release.date.month] }} {{ release.date.year }}</td>
-  <td class="requires">macOS {{ release.requires }}+</td>
-  <td class="swift">
-    <ul>
-    {% include release_bullets.html releases=release.compilers.swift label="Swift" %}
-    </ul>
+{%- assign release = include.release -%}
+{%- assign kind = release.version.release -%}
+{%- assign months = ",Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec" | split: "," -%}
+{%- assign class = "release" -%}
+{%- if kind.gm == nil and kind.release == nil -%}
+  {%- assign class = "beta" -%}
+{%- endif -%}
+{%- assign label = "GM" -%}
+{%- if kind.gmSeed -%}
+  {%- assign label = "GM Seed " | append: kind.gmSeed -%}
+{%- elsif kind.release -%}
+  {%- assign label = "Release" -%}
+{%- elsif kind.rc -%}
+  {%- assign label = "RC " | append: kind.rc -%}
+{%- elsif kind.beta -%}
+  {%- assign label = "Beta " | append: kind.beta -%}
+{%- elsif kind.dp -%}
+  {%- assign label = "DP " | append: kind.dp -%}
+{%- endif -%}
+{%- capture displayName -%}{{ release.name }} {{ release.version.number }} {{ label }}{%- endcapture -%}
+{%- comment -%} data-search holds searchable phrases that aren't spelled out in the visible cells. {%- endcomment -%}
+<tr class="xcode" data-scope="{{ class }}" data-major="{{ release.version.number | split: "." | first }}" data-search="{{ displayName | escape }}|{{ release.date.day }} {{ months[release.date.month] }} {{ release.date.year }}|macOS {{ release.requires }}+{% for swift in release.compilers.swift %}|Swift {{ swift.number }} ({{ swift.build }}){% endfor %}{% for arch in release.links.download.architectures %}|{{ arch }}{% endfor %}">
+  <td data-column="version">
+    <div class="version">{{ release.version.number }}</div>
+    <div class="product">{{ release.name }}</div>
   </td>
-  <td class="sdk">
+  <td data-column="release">
+    <div class="date">{{ months[release.date.month] }} {{ release.date.day }}, {{ release.date.year }}</div>
+    <span class="badge badge--{{ class }}">{{ label }}</span>
+  </td>
+  <td data-column="build"><code>{{ release.version.build }}</code></td>
+  <td data-column="requires">{{ release.requires }}</td>
+  <td data-column="swift">
+    {%- for swift in release.compilers.swift -%}
+    <div title="Swift {{ swift.number }} ({{ swift.build }})">{{ swift.number }}</div>
+    {%- endfor -%}
+  </td>
+  <td data-column="sdks">
     <ul>
-    {% include release_bullets.html releases=release.sdks.macOS label="macOS" %}
     {% include release_bullets.html releases=release.sdks.iOS label="iOS" %}
-    {% include release_bullets.html releases=release.sdks.watchOS label="watchOS" %}
+    {% include release_bullets.html releases=release.sdks.macOS label="macOS" %}
     {% include release_bullets.html releases=release.sdks.tvOS label="tvOS" %}
     {% include release_bullets.html releases=release.sdks.visionOS label="visionOS" %}
+    {% include release_bullets.html releases=release.sdks.watchOS label="watchOS" %}
     </ul>
   </td>
-  <td class="download">
-  {% if release.links.download.url %}
-    <a href="https://developer.apple.com/services-account/download?path={{ release.links.download.url | replace_first: "https://download.developer.apple.com", "" }}" alt="Download {{ release.name }} {{ release.version.number }} {{ betaLabel }}">Download</a>
-  {% endif %}
+  <td data-column="download">
+  {%- if release.links.download.url -%}
+    <a class="download-link" href="https://developer.apple.com/services-account/download?path={{ release.links.download.url | replace_first: "https://download.developer.apple.com", "" }}" aria-label="Download {{ displayName | escape }}"><svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg>Download</a>
+    {%- if release.links.download.architectures -%}
+    <div class="archs">{% for arch in release.links.download.architectures %}<span class="pill-arch">{{ arch }}</span>{% endfor %}</div>
+    {%- endif -%}
+  {%- endif -%}
   </td>
-  <td class="release-notes">
-  {% if release.links.notes.url %}
-    <a href="{{ release.links.notes.url }}" alt="{{ release.name }} {{ release.version.number }} {{ betaLabel }} Release Notes">Release Notes</a>
-  {% endif %}
+  <td data-column="notes">
+  {%- if release.links.notes.url -%}
+    <a class="notes-link" href="{{ release.links.notes.url }}" aria-label="{{ displayName | escape }} release notes"><svg class="icon" aria-hidden="true"><use href="#icon-notes"></use></svg>Release notes</a>
+  {%- endif -%}
   </td>
 </tr>

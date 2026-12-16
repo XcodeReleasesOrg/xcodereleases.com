@@ -1,0 +1,110 @@
+---
+title: Xcode Releases
+description: More than you ever wanted to know™
+lede: Every Xcode build, all in one place. Browse official releases, betas, RCs, and GM seeds with direct download links from Apple plus build, Swift, and SDK metadata.
+layout: base
+---
+{%- assign months = ",Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec" | split: "," -%}
+{%- assign latest = site.data.releases | sort: "_dateOrder" | last -%}
+{%- assign byVersion = site.data.releases | sort: "_versionOrder" | reverse -%}
+{%- capture majorList -%}
+  {%- assign previous = "" -%}
+  {%- for release in byVersion -%}
+    {%- assign major = release.version.number | split: "." | first -%}
+    {%- if major != previous -%}{%- unless previous == "" -%},{%- endunless -%}{{ major }}{%- assign previous = major -%}{%- endif -%}
+  {%- endfor -%}
+{%- endcapture -%}
+{%- assign majors = majorList | split: "," | uniq -%}
+{%- assign columns = "version:Version,release:Release,build:Build,requires:Min macOS,swift:Swift,sdks:Bundled SDKs,download:Download,notes:Release notes" | split: "," %}
+<section class="panel accent-card">
+  <p>All downloads are hosted by Apple. Links on this site take you directly to Apple's download pages.</p>
+  <p>This is not an official Apple website. <a href="https://opencollective.com/xcodereleases">Please consider supporting this project on OpenCollective</a>.</p>
+  <p>Stay up-to-date via our <a href="{{ site.url }}/data.json">JSON API</a>, <a href="{{ site.url }}/api/all.rss">RSS feed</a>, and <a href="https://techhub.social/@xcodereleases">Mastodon account</a>.</p>
+  <p class="accent-meta">
+    <span>Latest published: {{ months[latest.date.month] }} {{ latest.date.day }}, {{ latest.date.year }}</span>
+    <span>Entries loaded: {{ site.data.releases | size }}</span>
+  </p>
+</section>
+
+<div class="content-grid">
+  <aside class="sidebar">
+    <div class="panel filters">
+      {% include release_filters.html majors=majors %}
+    </div>
+    <div class="panel beta-help">
+      <div class="filter-title">What counts as a beta?</div>
+      <p>Anything not marked as a final release: betas, RCs, GM seeds, and developer previews are grouped under the “Betas / RC” filter for quick pivots.</p>
+      <div class="archs">
+        <span class="pill-arch">Beta</span>
+        <span class="pill-arch">RC</span>
+        <span class="pill-arch">GM Seed</span>
+        <span class="pill-arch">Dev Preview</span>
+      </div>
+    </div>
+  </aside>
+
+  <main class="panel results">
+    <div class="search-row">
+      <div class="search-field">
+        <svg class="icon" aria-hidden="true"><use href="#icon-search"></use></svg>
+        <input type="search" id="filter-text" placeholder="Search versions, builds, Swift, SDKs..." aria-label="Search releases" autocomplete="off">
+      </div>
+      <button type="button" class="ghost-button" id="filter-toggle" aria-expanded="false" aria-controls="narrow-filters">
+        <svg class="icon" aria-hidden="true"><use href="#icon-sliders"></use></svg>
+        Filter
+      </button>
+    </div>
+
+    <div class="filters" id="narrow-filters" hidden>
+      {% include release_filters.html majors=majors %}
+    </div>
+
+    <div class="toolbar">
+      <span id="result-count" role="status">{{ site.data.releases | size }} releases</span>
+      <span>Newest first</span>
+      <details class="column-menu" id="column-menu">
+        <summary class="ghost-button">
+          <svg class="icon" aria-hidden="true"><use href="#icon-columns"></use></svg>
+          Columns
+        </summary>
+        <div class="panel column-panel">
+          <div class="column-panel-header">
+            <div>
+              <div class="filter-title">Choose columns</div>
+              <div class="filter-hint">Show or hide table fields</div>
+            </div>
+            <button type="button" class="ghost-button" id="column-reset">Reset</button>
+          </div>
+          <div class="column-options">
+          {%- for column in columns -%}
+            {%- assign parts = column | split: ":" %}
+            <label><input type="checkbox" data-column-toggle="{{ parts[0] }}" checked> {{ parts[1] }}</label>
+          {%- endfor %}
+          </div>
+        </div>
+      </details>
+    </div>
+
+    <div class="table-scroll">
+      <table id="xcodes">
+        <thead>
+          <tr>
+          {%- for column in columns -%}
+            {%- assign parts = column | split: ":" %}
+            <th scope="col" data-column="{{ parts[0] }}">{{ parts[1] }}{% if parts[0] == "download" or parts[0] == "notes" %}<a href="#fn1"{% if parts[0] == "download" %} id="ret-fn1"{% endif %} aria-label="See footnote 1">¹</a>{% endif %}</th>
+          {%- endfor %}
+          </tr>
+        </thead>
+        <tbody>
+{% for release in site.data.releases %}
+{% include xcode_row.html release=release %}
+{% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+    <p class="footnote" id="fn1">¹ If the direct download link doesn't work, you can find most downloads on <a href="https://developer.apple.com/download/all/?q=Xcode">developer.apple.com/download/all/?q=Xcode</a>. Alternatively, make sure you're logged in to developer.apple.com, and then reload xcodereleases.com. <a href="#ret-fn1" aria-label="Back to table">[↑]</a></p>
+  </main>
+</div>
+
+<script src="{{ '/assets/js/releases.js?v=' | append: site.github.build_revision | relative_url }}"></script>
