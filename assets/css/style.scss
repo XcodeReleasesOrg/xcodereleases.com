@@ -271,6 +271,58 @@ code {
   gap: .25rem;
 }
 
+// ---- Current and development versions ----
+
+.version-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.version-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+
+  .version-icon {
+    flex: none;
+    width: 4rem;
+    height: 4rem;
+  }
+
+  p { margin: .5rem 0 0; }
+
+  .eyebrow { font-weight: 600; }
+
+  .version-name {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .25rem .75rem;
+    font-size: 1.5rem;
+    font-weight: 600;
+  }
+
+  .version-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .25rem .75rem;
+    color: var(--muted);
+    font-size: .875rem;
+  }
+
+  .version-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .5rem 1rem;
+    margin-top: 1rem;
+    font-size: .875rem;
+  }
+}
+
 // ---- Filters ----
 
 .content-grid {

@@ -26,6 +26,26 @@ layout: base
   </p>
 </section>
 
+{%- comment -%}
+  The data flags every version that nothing has superseded yet: the latest final release, plus
+  any number of pre-releases. Final releases come first, then pre-releases, newest first.
+{%- endcomment -%}
+{%- assign currentXcodes = byVersion | where: "_isCurrent", true -%}
+{%- if currentXcodes.size > 0 %}
+<div class="version-cards">
+  {%- for release in currentXcodes -%}
+    {%- if release.version.release.release or release.version.release.gm %}
+  {% include version_card.html title="Current" release=release class="release" %}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- for release in currentXcodes -%}
+    {%- unless release.version.release.release or release.version.release.gm %}
+  {% include version_card.html title="Development" release=release class="beta" %}
+    {%- endunless -%}
+  {%- endfor %}
+</div>
+{%- endif %}
+
 <div class="content-grid">
   <aside class="sidebar">
     <div class="panel filters">

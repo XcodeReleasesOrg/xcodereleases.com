@@ -5,18 +5,7 @@
 {%- if kind.gm == nil and kind.release == nil -%}
   {%- assign class = "beta" -%}
 {%- endif -%}
-{%- assign label = "GM" -%}
-{%- if kind.gmSeed -%}
-  {%- assign label = "GM Seed " | append: kind.gmSeed -%}
-{%- elsif kind.release -%}
-  {%- assign label = "Release" -%}
-{%- elsif kind.rc -%}
-  {%- assign label = "RC " | append: kind.rc -%}
-{%- elsif kind.beta -%}
-  {%- assign label = "Beta " | append: kind.beta -%}
-{%- elsif kind.dp -%}
-  {%- assign label = "DP " | append: kind.dp -%}
-{%- endif -%}
+{%- capture label -%}{% include release_label.html kind=kind %}{%- endcapture -%}
 {%- capture displayName -%}{{ release.name }} {{ release.version.number }} {{ label }}{%- endcapture -%}
 {%- comment -%} data-search holds searchable phrases that aren't spelled out in the visible cells. {%- endcomment -%}
 <tr class="xcode" data-scope="{{ class }}" data-major="{{ release.version.number | split: "." | first }}" data-search="{{ displayName | escape }}|{{ release.date.day }} {{ months[release.date.month] }} {{ release.date.year }}|macOS {{ release.requires }}+{% for swift in release.compilers.swift %}|Swift {{ swift.number }} ({{ swift.build }}){% endfor %}{% for arch in release.links.download.architectures %}|{{ arch }}{% endfor %}">

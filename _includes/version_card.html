@@ -1,0 +1,32 @@
+{%- comment -%} A highlighted version above the table. {%- endcomment -%}
+{%- assign release = include.release -%}
+{%- assign months = ",Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec" | split: "," -%}
+{%- comment -%} Like Apple's own builds, betas get the beta icon, but RCs get the regular one. {%- endcomment -%}
+{%- assign icon = "/assets/images/xcode.png" -%}
+{%- if release.version.release.beta or release.version.release.dp -%}
+  {%- assign icon = "/assets/images/xcode-beta.png" -%}
+{%- endif -%}
+<section class="panel version-card">
+  <img class="version-icon" src="{{ icon | relative_url }}" width="64" height="64" alt="">
+  <div>
+    <h2 class="eyebrow">{{ include.title }}</h2>
+    {%- capture label -%}{% include release_label.html kind=release.version.release %}{%- endcapture %}
+    <p class="version-name">{{ release.name }} {{ release.version.number }} <span class="badge badge--{{ include.class }}">{{ label }}</span></p>
+    <p class="version-meta">
+      {%- if release.compilers.swift %}
+      <span>Swift {{ release.compilers.swift.last.number }}</span>
+      {%- endif %}
+      <span>macOS {{ release.requires }}+</span>
+      <span>{{ months[release.date.month] }} {{ release.date.day }}, {{ release.date.year }}</span>
+      <code>{{ release.version.build }}</code>
+    </p>
+    <p class="version-links">
+      {%- if release.links.download.url %}
+      <a class="download-link" href="https://developer.apple.com/services-account/download?path={{ release.links.download.url | replace_first: "https://download.developer.apple.com", "" }}" aria-label="Download {{ release.name }} {{ release.version.number }} {{ label }}"><svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg>Download</a>
+      {%- endif %}
+      {%- if release.links.notes.url %}
+      <a class="notes-link" href="{{ release.links.notes.url }}" aria-label="{{ release.name }} {{ release.version.number }} {{ label }} release notes"><svg class="icon" aria-hidden="true"><use href="#icon-notes"></use></svg>Release notes</a>
+      {%- endif %}
+    </p>
+  </div>
+</section>

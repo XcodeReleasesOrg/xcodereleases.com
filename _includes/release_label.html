@@ -1,0 +1,9 @@
+{%- comment -%} Outputs e.g. "Release", "RC 1" or "Beta 2" for a version's `release` object. {%- endcomment -%}
+{%- assign kind = include.kind -%}
+{%- if kind.gmSeed -%}GM Seed {{ kind.gmSeed }}
+{%- elsif kind.release -%}Release
+{%- elsif kind.rc -%}RC {{ kind.rc }}
+{%- elsif kind.beta -%}Beta {{ kind.beta }}
+{%- elsif kind.dp -%}DP {{ kind.dp }}
+{%- else -%}GM
+{%- endif -%}
