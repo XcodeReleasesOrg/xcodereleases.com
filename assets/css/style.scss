@@ -142,7 +142,9 @@ code {
 // ---- Page ----
 
 .page {
-  max-width: 80rem;
+  // Leaves the release table some slack: a browser's minimum font size setting (e.g. 14px
+  // in Safari) enlarges the small text and makes the table wider.
+  max-width: 84rem;
   margin: 0 auto;
   padding: 2.5rem 1rem;
 }
@@ -735,6 +737,10 @@ div.xcode {
 
 @media (min-width: 64rem) {
   .page { padding-top: 3.5rem; padding-bottom: 3.5rem; }
+}
+
+// The sidebar only appears once the release table fits next to it.
+@media (min-width: 80rem) {
   .content-grid { grid-template-columns: minmax(0, 3fr) minmax(0, 9fr); gap: 2rem; margin-top: 2.5rem; }
 
   // Scrolls on its own when the open filters are taller than the window. The padding
