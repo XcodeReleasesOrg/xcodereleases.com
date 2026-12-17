@@ -1,0 +1,4 @@
+{%- comment -%} Outputs the major macOS version of e.g. "26.2" ("26") or "10.15.4" ("10.15"). {%- endcomment -%}
+{%- assign macosParts = include.version | split: "." -%}
+{{- macosParts[0] -}}
+{%- if macosParts[0] == "10" -%}.{{ macosParts[1] | default: "0" }}{%- endif -%}

@@ -7,8 +7,10 @@
 {%- endif -%}
 {%- capture label -%}{% include release_label.html kind=kind %}{%- endcapture -%}
 {%- capture displayName -%}{{ release.name }} {{ release.version.number }} {{ label }}{%- endcapture -%}
+{%- capture macos -%}{% include macos_major.html version=release.requires %}{%- endcapture -%}
+{%- capture identical -%}{% include identical_badge.html release=release %}{%- endcapture -%}
 {%- comment -%} data-search holds searchable phrases that aren't spelled out in the visible cells. {%- endcomment -%}
-<tr class="xcode" data-scope="{{ class }}" data-major="{{ release.version.number | split: "." | first }}" data-search="{{ displayName | escape }}|{{ release.date.day }} {{ months[release.date.month] }} {{ release.date.year }}|macOS {{ release.requires }}+{% for swift in release.compilers.swift %}|Swift {{ swift.number }} ({{ swift.build }}){% endfor %}{% for arch in release.links.download.architectures %}|{{ arch }}{% endfor %}">
+<tr class="xcode" data-scope="{{ class }}" data-major="{{ release.version.number | split: "." | first }}" data-macos="{{ macos }}" data-search="{{ displayName | escape }}|{{ release.date.day }} {{ months[release.date.month] }} {{ release.date.year }}|macOS {{ release.requires }}+{% for swift in release.compilers.swift %}|Swift {{ swift.number }} ({{ swift.build }}){% endfor %}{% for arch in release.links.download.architectures %}|{{ arch }}{% endfor %}">
   <td data-column="version">
     <div class="version">{{ release.version.number }}</div>
     <div class="product">{{ release.name }}</div>
@@ -16,9 +18,12 @@
   <td data-column="release">
     <div class="date">{{ months[release.date.month] }} {{ release.date.day }}, {{ release.date.year }}</div>
     <span class="badge badge--{{ class }}">{{ label }}</span>
+    {%- if identical != "" %}
+    <div>{{ identical }}</div>
+    {%- endif %}
   </td>
   <td data-column="build"><code>{{ release.version.build }}</code></td>
-  <td data-column="requires">{{ release.requires }}</td>
+  <td data-column="requires">{{ release.requires }}+</td>
   <td data-column="swift">
     {%- for swift in release.compilers.swift -%}
     <div title="Swift {{ swift.number }} ({{ swift.build }})">{{ swift.number }}{% if swift.build %}<span class="build-number"> ({{ swift.build }})</span>{% endif %}</div>
@@ -43,7 +48,7 @@
   </td>
   <td data-column="notes">
   {%- if release.links.notes.url -%}
-    <a class="notes-link" href="{{ release.links.notes.url }}" aria-label="{{ displayName | escape }} release notes"><svg class="icon" aria-hidden="true"><use href="#icon-notes"></use></svg>Release notes</a>
+    <a class="notes-link" href="{{ release.links.notes.url }}" aria-label="{{ displayName | escape }} release notes"><svg class="icon" aria-hidden="true"><use href="#icon-notes"></use></svg>Notes</a>
   {%- endif -%}
   </td>
 </tr>

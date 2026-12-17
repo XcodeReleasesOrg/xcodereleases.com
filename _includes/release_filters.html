@@ -1,5 +1,5 @@
 {%- comment -%}
-  The release type and major version filters. Included twice: in the sidebar (wide screens)
+  The release type, major version and minimum macOS filters. Included twice: in the sidebar (wide screens)
   and under the search field (narrow screens). assets/js/releases.js keeps the copies in sync.
 {%- endcomment -%}
 <div class="filter-group">
@@ -13,7 +13,7 @@
     <button type="button" class="filter-pill" data-filter="scope" data-value="beta" aria-pressed="false">Betas / RC</button>
   </div>
 </div>
-<details class="filter-group majors">
+<details class="filter-group filter-section">
   <summary>
     <span>
       <span class="filter-title">Major releases</span>
@@ -28,6 +28,24 @@
     <button type="button" class="filter-pill is-active" data-filter="major" data-value="" aria-pressed="true">All</button>
     {%- for major in include.majors %}
     <button type="button" class="filter-pill" data-filter="major" data-value="{{ major }}" aria-pressed="false">{{ major }}</button>
+    {%- endfor %}
+  </div>
+</details>
+<details class="filter-group filter-section">
+  <summary>
+    <span>
+      <span class="filter-title">Minimum macOS</span>
+      <span class="filter-hint">Required to run Xcode</span>
+    </span>
+    <span class="ghost-button">
+      <svg class="icon" aria-hidden="true"><use href="#icon-chevron"></use></svg>
+      <span class="when-closed">Show</span><span class="when-open">Hide</span>
+    </span>
+  </summary>
+  <div class="pill-grid" role="group" aria-label="Minimum macOS">
+    <button type="button" class="filter-pill is-active" data-filter="macos" data-value="" aria-pressed="true">All</button>
+    {%- for macos in include.macosVersions %}
+    <button type="button" class="filter-pill" data-filter="macos" data-value="{{ macos }}" aria-pressed="false">{{ macos }}</button>
     {%- endfor %}
   </div>
 </details>

@@ -1,0 +1,19 @@
+{%- comment -%}
+  Builds with the same SHA-1 are the same download. Outputs a badge when a pre-release was
+  shipped unchanged, for both the pre-release and the public release. Outputs nothing otherwise.
+{%- endcomment -%}
+{%- assign sha1 = include.release.checksums.sha1 -%}
+{%- if sha1 -%}
+  {%- assign isPublic = false -%}
+  {%- if include.release.version.release.gm or include.release.version.release.release -%}{%- assign isPublic = true -%}{%- endif -%}
+  {%- for other in site.data.releases -%}
+    {%- if other.checksums.sha1 == sha1 -%}
+      {%- assign otherIsPublic = false -%}
+      {%- if other.version.release.gm or other.version.release.release -%}{%- assign otherIsPublic = true -%}{%- endif -%}
+      {%- if otherIsPublic != isPublic -%}
+        <span class="badge badge--identical" title="Same download, SHA-1 {{ sha1 }}">Same as {{ other.version.number }} {% include release_label.html kind=other.version.release %}</span>
+        {%- break -%}
+      {%- endif -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endif -%}

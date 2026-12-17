@@ -4,6 +4,7 @@
 //   ?q=      search terms; every term must match, and "quoted phrases" are kept together
 //   ?scope=  "release" or "beta"
 //   ?major=  a major version, e.g. "26"
+//   ?macos=  the major version of the minimum required macOS, e.g. "15" or "10.15"
 // Column and build number choices are per-browser preferences, so they live in localStorage instead.
 (function () {
   "use strict";
@@ -14,20 +15,28 @@
   const searchField = document.getElementById("filter-text");
   const resultCount = document.getElementById("result-count");
   const pills = Array.from(document.querySelectorAll("[data-filter]"));
-  const state = { q: "", scope: "", major: "" };
+  const state = { q: "", scope: "", major: "", macos: "" };
 
   // ---- Filtering ----
 
-  // Search everything shown in a row except the link columns, whose text is the same in every row.
+  // The "Same as 27.3 RC 1" badge names another row, so searching for that row shouldn't find this one.
+  function searchableText(cell) {
+    const copy = cell.cloneNode(true);
+    copy.querySelectorAll(".badge--identical").forEach(function (badge) { badge.remove(); });
+    return copy.textContent;
+  }
+
+  // Search everything else shown in a row except the link columns, whose text is the same in every row.
   const rows = Array.from(document.querySelectorAll("tr.xcode")).map(function (element) {
     const cells = Array.from(element.querySelectorAll(
       "td:not([data-column='download']):not([data-column='notes'])"
     ));
-    const text = [element.dataset.search].concat(cells.map(function (cell) { return cell.textContent; }));
+    const text = [element.dataset.search].concat(cells.map(searchableText));
     return {
       element: element,
       scope: element.dataset.scope,
       major: element.dataset.major,
+      macos: element.dataset.macos,
       text: text.join("|").replace(/\s+/g, " ").toLowerCase()
     };
   });
@@ -48,6 +57,7 @@
     rows.forEach(function (row) {
       const show = (state.scope === "" || row.scope === state.scope)
         && (state.major === "" || row.major === state.major)
+        && (state.macos === "" || row.macos === state.macos)
         && terms.every(function (term) { return row.text.includes(term); });
       row.element.hidden = !show;
       if (show) { visible += 1; }
@@ -65,7 +75,7 @@
   function readURL() {
     const params = new URLSearchParams(window.location.search);
     state.q = (params.get("q") || "").trim();
-    ["scope", "major"].forEach(function (name) {
+    ["scope", "major", "macos"].forEach(function (name) {
       // Ignore values there is no button for, rather than showing an empty table.
       const value = params.get(name) || "";
       const known = pills.some(function (pill) {
@@ -106,10 +116,13 @@
   searchField.value = state.q;
   applyFilter();
 
-  // If a major version is selected, don't hide that fact inside a collapsed section.
-  if (state.major !== "") {
-    document.querySelectorAll(".majors").forEach(function (section) { section.open = true; });
-  }
+  // If a version is selected, don't hide that fact inside a collapsed section.
+  pills.forEach(function (pill) {
+    const section = pill.closest("details");
+    if (section && pill.dataset.value !== "" && state[pill.dataset.filter] === pill.dataset.value) {
+      section.open = true;
+    }
+  });
 
   const filterToggle = document.getElementById("filter-toggle");
   const narrowFilters = document.getElementById("narrow-filters");

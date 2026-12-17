@@ -15,7 +15,23 @@ layout: base
   {%- endfor -%}
 {%- endcapture -%}
 {%- assign majors = majorList | split: "," | uniq -%}
-{%- assign columns = "version:Version,release:Release,build:Build,requires:Min macOS,swift:Swift,sdks:Bundled SDKs,download:Download,notes:Release notes" | split: "," %}
+{%- comment -%} "10.9" would sort after "10.15", so sort on a zero-padded copy: "10.09:10.9". {%- endcomment -%}
+{%- capture macosList -%}
+  {%- for release in site.data.releases -%}
+    {%- capture macos -%}{% include macos_major.html version=release.requires %}{%- endcapture -%}
+    {%- assign parts = macos | split: "." -%}
+    {%- assign minor = parts[1] | default: "0" | prepend: "0" | slice: -2, 2 -%}
+    {%- unless forloop.first -%},{%- endunless -%}{{ parts[0] }}.{{ minor }}:{{ macos }}
+  {%- endfor -%}
+{%- endcapture -%}
+{%- assign macosSorted = macosList | split: "," | uniq | sort | reverse -%}
+{%- capture macosList -%}
+  {%- for entry in macosSorted -%}
+    {%- unless forloop.first -%},{%- endunless -%}{{ entry | split: ":" | last }}
+  {%- endfor -%}
+{%- endcapture -%}
+{%- assign macosVersions = macosList | split: "," -%}
+{%- assign columns = "version:Version,release:Release,build:Build,requires:Min macOS,swift:Swift,sdks:SDKs,download:Download,notes:Release notes" | split: "," %}
 <section class="panel accent-card">
   <p>All downloads are hosted by Apple. Links on this site take you directly to Apple's download pages.</p>
   <p>This is not an official Apple website. <a href="https://opencollective.com/xcodereleases">Please consider supporting this project on OpenCollective</a>.</p>
@@ -49,7 +65,7 @@ layout: base
 <div class="content-grid">
   <aside class="sidebar">
     <div class="panel filters">
-      {% include release_filters.html majors=majors %}
+      {% include release_filters.html majors=majors macosVersions=macosVersions %}
     </div>
     <div class="panel beta-help">
       <div class="filter-title">What counts as a beta?</div>
@@ -76,7 +92,7 @@ layout: base
     </div>
 
     <div class="filters" id="narrow-filters" hidden>
-      {% include release_filters.html majors=majors %}
+      {% include release_filters.html majors=majors macosVersions=macosVersions %}
     </div>
 
     <div class="toolbar">

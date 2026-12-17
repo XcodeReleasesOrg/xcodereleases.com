@@ -12,8 +12,10 @@
   --muted: #5b6478;
   --border: #e2e8f0;
   --subtle: #e9eef5;
+  --subtle-strong: #dbe3ed;
   --accent: #4ea9f4;
   --accent-strong: #2e8cce;
+  --accent-glow: rgba(78, 169, 244, .25);
   --link: #1b7fc6;
   --shadow: 0 18px 35px rgba(15, 23, 42, .08);
   --glow-a: rgba(37, 99, 235, .08);
@@ -24,32 +26,56 @@
   --beta-text: #c2410c;
   --beta-bg: rgba(251, 146, 60, .15);
   --beta-border: rgba(251, 146, 60, .3);
+  --identical-text: #15803d;
+  --identical-bg: rgba(34, 197, 94, .12);
+  --identical-border: rgba(34, 197, 94, .3);
 }
 
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --bg: #0b0c10;
-  --panel: #111216;
-  --panel-muted: #0d0e12;
-  --text: #e5e7eb;
-  --muted: #9ca3af;
-  --border: rgba(255, 255, 255, .08);
-  --subtle: rgba(255, 255, 255, .05);
-  --accent-strong: #76c0ff;
-  --link: #76c0ff;
-  --shadow: 0 18px 45px rgba(0, 0, 0, .48);
-  --glow-a: rgba(255, 255, 255, .05);
-  --glow-b: rgba(255, 255, 255, .04);
-  --release-text: #d7e7ff;
-  --release-bg: rgba(127, 177, 255, .12);
-  --release-border: rgba(127, 177, 255, .2);
-  --beta-text: #ffdeb8;
-  --beta-bg: rgba(255, 184, 122, .16);
-  --beta-border: rgba(255, 184, 122, .32);
+  --bg: #1b1e25;
+  --panel: #242831;
+  --panel-muted: #1f232b;
+  --text: #dde1e8;
+  --muted: #a3abb8;
+  --border: rgba(255, 255, 255, .1);
+  --subtle: rgba(255, 255, 255, .07);
+  --subtle-strong: rgba(255, 255, 255, .12);
+  --accent: #3d749f;
+  --accent-strong: #34658c;
+  --accent-glow: transparent;
+  --link: #94bfe0;
+  --shadow: 0 12px 30px rgba(0, 0, 0, .22);
+  --glow-a: rgba(255, 255, 255, .03);
+  --glow-b: rgba(255, 255, 255, .02);
+  --release-text: #c3d9ec;
+  --release-bg: rgba(127, 177, 220, .14);
+  --release-border: rgba(127, 177, 220, .24);
+  --beta-text: #f0d0a8;
+  --beta-bg: rgba(240, 180, 125, .14);
+  --beta-border: rgba(240, 180, 125, .28);
+  --identical-text: #b5dcc2;
+  --identical-bg: rgba(134, 205, 160, .13);
+  --identical-border: rgba(134, 205, 160, .26);
 }
 
 $mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 $accent-gradient: linear-gradient(135deg, var(--accent), var(--accent-strong));
+
+// Epilogue leaves more room below its capitals than above them, so text that is centered by its
+// line box looks too high. Move it down by this much, without changing the size of its container.
+// Browsers round font metrics to whole pixels, so text of 12px or so needs a bit more. IBM Plex
+// Mono is slightly off in the other direction.
+$text-shift: .094em;
+$small-text-shift: .13em;
+$mono-shift: -.026em;
+
+@mixin centered-padding($vertical, $horizontal, $shift: $text-shift) {
+  padding: calc(#{$vertical} + #{$shift}) $horizontal calc(#{$vertical} - #{$shift});
+}
+
+// An icon or checkbox next to text: center it on the capitals instead of on the line box.
+@mixin centered-on-text($shift: $text-shift) { margin-bottom: $shift * 2; }
 
 // ---- Base ----
 
@@ -89,12 +115,12 @@ summary {
 }
 
 :focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--link);
   outline-offset: 2px;
 }
 
 code {
-  padding: .15rem .35rem;
+  @include centered-padding(.15rem, .35rem, $mono-shift);
   border-radius: 6px;
   background: var(--subtle);
   font-family: $mono;
@@ -102,6 +128,7 @@ code {
 }
 
 .icon {
+  @include centered-on-text;
   flex: none;
   width: 1rem;
   height: 1rem;
@@ -168,7 +195,7 @@ code {
 .accent-card {
   border-color: transparent;
   background: $accent-gradient;
-  box-shadow: 0 18px 38px rgba(78, 169, 244, .25);
+  box-shadow: 0 18px 38px var(--accent-glow);
   color: #fff;
   font-size: .875rem;
   line-height: 1.625;
@@ -212,18 +239,18 @@ code {
 
 .ghost-button {
   flex: none;
-  padding: .55rem .8rem;
+  @include centered-padding(.55rem, .8rem);
   font-size: .875rem;
 }
 
 .filter-pill {
   justify-content: center;
-  padding: .6rem .9rem;
+  @include centered-padding(.6rem, .9rem);
 
   &.is-active {
     border-color: transparent;
     background: $accent-gradient;
-    box-shadow: 0 16px 28px rgba(31, 122, 224, .25);
+    box-shadow: 0 16px 28px var(--accent-glow);
     color: #fff;
   }
 }
@@ -233,7 +260,7 @@ code {
   align-items: center;
   justify-content: center;
   min-height: 28px;
-  padding: .2rem .65rem;
+  @include centered-padding(.2rem, .65rem, $small-text-shift);
   border: 1px solid;
   border-radius: 999px;
   font-size: .75rem;
@@ -256,8 +283,14 @@ code {
   color: var(--beta-text);
 }
 
+.badge--identical {
+  border-color: var(--identical-border);
+  background: var(--identical-bg);
+  color: var(--identical-text);
+}
+
 .pill-arch {
-  padding: .25rem .6rem;
+  @include centered-padding(.25rem, .6rem, $small-text-shift);
   border-radius: 999px;
   background: var(--subtle);
   color: var(--muted);
@@ -302,6 +335,8 @@ code {
     gap: .25rem .75rem;
     font-size: 1.5rem;
     font-weight: 600;
+
+    .badge { margin-bottom: $text-shift / 1em * 2 * 1.5rem; }
   }
 
   .version-meta {
@@ -311,6 +346,8 @@ code {
     gap: .25rem .75rem;
     color: var(--muted);
     font-size: .875rem;
+
+    code { margin-bottom: $text-shift / 1em * 2 * .875rem; }
   }
 
   .version-links {
@@ -364,7 +401,7 @@ code {
   margin-top: 1rem;
 }
 
-.majors {
+.filter-section {
   summary {
     display: flex;
     align-items: center;
@@ -372,7 +409,17 @@ code {
     gap: .75rem;
   }
 
-  .ghost-button { font-size: .75rem; }
+  .ghost-button {
+    @include centered-padding(.55rem, .8rem, $small-text-shift);
+    font-size: .75rem;
+
+    // A full-size icon is taller than this text's line, and would push the text off center.
+    .icon {
+      @include centered-on-text($small-text-shift);
+      width: .875rem;
+      height: .875rem;
+    }
+  }
 
   &[open] .when-closed, &:not([open]) .when-open { display: none; }
   &[open] summary .icon { transform: rotate(180deg); }
@@ -403,6 +450,7 @@ code {
     position: absolute;
     top: 50%;
     left: .7rem;
+    margin: 0;
     color: var(--muted);
     pointer-events: none;
     transform: translateY(-50%);
@@ -411,7 +459,8 @@ code {
   input {
     width: 100%;
     height: 48px;
-    padding: .75rem .9rem .75rem 2rem;
+    @include centered-padding(.75rem, .9rem);
+    padding-left: 2rem;
     border: 1px solid var(--border);
     border-radius: 14px;
     background: var(--panel);
@@ -447,6 +496,8 @@ code {
   margin: .75rem 0 1.25rem;
   color: var(--muted);
   font-size: .75rem;
+
+  > span { padding-top: $small-text-shift * 2; }
 }
 
 .column-panel {
@@ -487,6 +538,7 @@ code {
     width: 16px;
     height: 16px;
     margin: 0;
+    @include centered-on-text;
     accent-color: var(--accent);
   }
 }
@@ -509,7 +561,7 @@ code {
   font-size: .875rem;
 
   th {
-    padding: .85rem .75rem;
+    padding: .85rem .5rem;
     border-bottom: 1px solid var(--border);
     background: var(--panel-muted);
     color: var(--muted);
@@ -521,7 +573,7 @@ code {
   }
 
   td {
-    padding: 1rem .75rem;
+    padding: 1rem .5rem;
     border-bottom: 1px solid var(--border);
     vertical-align: top;
   }
@@ -536,17 +588,27 @@ code {
 
   &:not(.show-builds) {
     .build-number { display: none; }
-    li[title] { white-space: nowrap; }
   }
 
-  // Swift build numbers can be long, so they get their own line in smaller text.
-  &.show-builds [data-column="swift"] { padding-right: .25rem; }
+  li[title] { white-space: nowrap; }
+
+  // Build numbers can be long, so they get their own line in smaller text.
+  &.show-builds [title] > .build-number { display: block; font-size: .75rem; }
+
+  &.show-builds [data-column="swift"], &.show-builds [data-column="sdks"] { padding-right: .25rem; }
 
   &.show-builds [data-column="swift"] div {
     min-width: 5.25rem;
     overflow-wrap: anywhere;
+  }
 
-    .build-number { display: block; font-size: .75rem; }
+  .badge--identical { margin-top: .4rem; }
+
+  // Build numbers take up the room that the widest badges need.
+  &.show-builds .badge--identical {
+    @include centered-padding(.2rem, .4rem, $small-text-shift);
+    font-size: .65rem;
+    letter-spacing: 0;
   }
 
   .version { font-size: 1rem; font-weight: 600; }
@@ -560,27 +622,32 @@ code {
 }
 
 .download-link, .notes-link {
+  @include centered-padding(.5rem, .75rem);
   display: inline-flex;
   align-items: center;
   gap: .5rem;
+  border-radius: .5rem;
   white-space: nowrap;
+  transition: background-color .15s;
+
+  &:hover { text-decoration: none; }
 }
 
 .download-link {
-  padding: .5rem .75rem;
-  border-radius: .5rem;
   background: var(--accent);
   box-shadow: 0 1px 3px rgba(0, 0, 0, .1);
   color: #fff;
-  transition: background-color .15s;
 
-  &:hover {
-    background: var(--accent-strong);
-    text-decoration: none;
-  }
+  &:hover { background: var(--accent-strong); }
 }
 
-.notes-link { color: var(--text); }
+// Quieter than the download button next to it.
+.notes-link {
+  background: var(--subtle);
+  color: var(--text);
+
+  &:hover { background: var(--subtle-strong); }
+}
 
 .footnote {
   margin: 1.25rem 0 0;
@@ -669,7 +736,19 @@ div.xcode {
 @media (min-width: 64rem) {
   .page { padding-top: 3.5rem; padding-bottom: 3.5rem; }
   .content-grid { grid-template-columns: minmax(0, 3fr) minmax(0, 9fr); gap: 2rem; margin-top: 2.5rem; }
-  .sidebar { display: block; position: sticky; top: 2rem; }
+
+  // Scrolls on its own when the open filters are taller than the window. The padding
+  // leaves room for the panels' shadows, which would otherwise be cut off.
+  .sidebar {
+    display: block;
+    position: sticky;
+    top: 0;
+    max-height: 100vh;
+    margin: -2rem -2rem 0;
+    padding: 2rem 2rem 3.5rem;
+    overflow-y: auto;
+  }
+
   #filter-toggle, #narrow-filters { display: none !important; }
 }
 

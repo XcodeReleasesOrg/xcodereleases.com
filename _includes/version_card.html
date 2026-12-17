@@ -11,7 +11,7 @@
   <div>
     <h2 class="eyebrow">{{ include.title }}</h2>
     {%- capture label -%}{% include release_label.html kind=release.version.release %}{%- endcapture %}
-    <p class="version-name">{{ release.name }} {{ release.version.number }} <span class="badge badge--{{ include.class }}">{{ label }}</span></p>
+    <p class="version-name">{{ release.name }} {{ release.version.number }} <span class="badge badge--{{ include.class }}">{{ label }}</span> {% include identical_badge.html release=release %}</p>
     <p class="version-meta">
       {%- if release.compilers.swift %}
       <span>Swift {{ release.compilers.swift.last.number }}</span>
