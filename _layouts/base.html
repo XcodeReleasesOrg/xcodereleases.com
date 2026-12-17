@@ -5,13 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <script>
       // Runs before first paint so the page never flashes the wrong theme.
+      // A stored "light" or "dark" overrides the system appearance; nothing stored follows it.
       (function () {
-        var theme = null;
-        try { theme = localStorage.getItem("theme"); } catch (e) {}
-        if (theme !== "dark" && theme !== "light") {
-          theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-        }
-        document.documentElement.dataset.theme = theme;
+        var choice = null;
+        try { choice = localStorage.getItem("theme"); } catch (e) {}
+        var system = window.matchMedia("(prefers-color-scheme: dark)");
+        window.applyTheme = function (value) {
+          choice = value === "light" || value === "dark" ? value : "system";
+          var theme = choice === "system" ? (system.matches ? "dark" : "light") : choice;
+          document.documentElement.dataset.theme = theme;
+          return choice;
+        };
+        window.applyTheme(choice);
+        var follow = function () { if (choice === "system") { window.applyTheme("system"); } };
+        if (system.addEventListener) { system.addEventListener("change", follow); } else { system.addListener(follow); }
       })();
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -38,23 +45,33 @@
           <h1>{{ page.title | default: site.title }}</h1>
           {% if page.lede %}<p class="lede">{{ page.lede }}</p>{% endif %}
         </div>
-        <button type="button" class="ghost-button" id="theme-toggle" aria-label="Toggle light or dark mode">
-          <svg class="icon theme-light" aria-hidden="true"><use href="#icon-sun"></use></svg>
-          <svg class="icon theme-dark" aria-hidden="true"><use href="#icon-moon"></use></svg>
-          <span class="theme-label theme-light">Light mode</span>
-          <span class="theme-label theme-dark">Dark mode</span>
-        </button>
+        <fieldset class="theme-switch" id="theme-switch">
+          <legend class="visually-hidden">Appearance</legend>
+          {%- assign themeOptions = "system:Match system appearance:monitor,light:Light mode:sun,dark:Dark mode:moon" | split: "," %}
+          {%- for option in themeOptions %}
+          {%- assign parts = option | split: ":" %}
+          <input type="radio" name="theme" id="theme-{{ parts[0] }}" value="{{ parts[0] }}">
+          <label for="theme-{{ parts[0] }}" title="{{ parts[1] }}"><svg class="icon" aria-hidden="true"><use href="#icon-{{ parts[2] }}"></use></svg><span class="visually-hidden">{{ parts[1] }}</span></label>
+          {%- endfor %}
+        </fieldset>
       </header>
 
       {{ content }}
     </div>
 
     <script>
-      document.getElementById("theme-toggle").addEventListener("click", function () {
-        var root = document.documentElement;
-        root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
-        try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
-      });
+      (function () {
+        var stored = null;
+        try { stored = localStorage.getItem("theme"); } catch (e) {}
+        var picker = document.getElementById("theme-switch");
+        picker.querySelector('input[value="' + window.applyTheme(stored) + '"]').checked = true;
+        picker.addEventListener("change", function (event) {
+          var choice = window.applyTheme(event.target.value);
+          try {
+            if (choice === "system") { localStorage.removeItem("theme"); } else { localStorage.setItem("theme", choice); }
+          } catch (e) {}
+        });
+      })();
     </script>
 
     {% if site.google_analytics %}
