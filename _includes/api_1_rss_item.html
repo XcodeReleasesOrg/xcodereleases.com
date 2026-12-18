@@ -1,0 +1,75 @@
+{%- comment -%}
+  One <item> of an /api/1/ RSS feed, for an Xcode from _data/api_1.json.
+{%- endcomment -%}
+{%- assign xcode = include.xcode -%}
+{%- assign kind = xcode.releaseKind -%}
+{%- assign label = "" -%}
+{%- case kind.name -%}
+  {%- when "beta" -%}{%- assign label = "Beta " | append: kind.number -%}
+  {%- when "rc" -%}{%- assign label = "RC " | append: kind.number -%}
+  {%- when "gmSeed" -%}{%- assign label = "GM Seed " | append: kind.number -%}
+  {%- when "dp" -%}{%- assign label = "DP " | append: kind.number -%}
+{%- endcase -%}
+{%- case kind.name -%}
+  {%- when "release", "gm" -%}{%- assign qualifier = kind.name -%}
+  {%- when "gmSeed" -%}{%- assign qualifier = "gm-seed-" | append: kind.number -%}
+  {%- else -%}{%- assign qualifier = kind.name | append: "-" | append: kind.number -%}
+{%- endcase -%}
+{%- capture displayName -%}{{ xcode.name }} {{ xcode.version.number }}{% if label != "" %} {{ label }}{% endif %}{%- endcapture -%}
+{%- assign date = xcode.releaseDate -%}
+{%- capture isoDate -%}{{ date.year }}-{{ date.month }}-{{ date.day }}{%- endcapture -%}
+
+{%- comment -%}
+  Released at 10am US Pacific time, so the offset depends on daylight saving time: from the
+  second Sunday in March to the first Sunday in November since 2007, and from the first Sunday
+  in April to the last Sunday in October before that. Days are compared as days of the year.
+{%- endcomment -%}
+{%- assign day = isoDate | date: "%j" | plus: 0 -%}
+{%- if date.year >= 2007 -%}
+  {%- capture first -%}{{ date.year }}-03-01{%- endcapture -%}
+  {%- assign weekday = first | date: "%w" | plus: 0 -%}
+  {%- assign firstDay = first | date: "%j" | plus: 0 -%}
+  {%- assign dstStart = 7 | minus: weekday | modulo: 7 | plus: 7 | plus: firstDay -%}
+  {%- capture first -%}{{ date.year }}-11-01{%- endcapture -%}
+  {%- assign weekday = first | date: "%w" | plus: 0 -%}
+  {%- assign firstDay = first | date: "%j" | plus: 0 -%}
+  {%- assign dstEnd = 7 | minus: weekday | modulo: 7 | plus: firstDay -%}
+{%- else -%}
+  {%- capture first -%}{{ date.year }}-04-01{%- endcapture -%}
+  {%- assign weekday = first | date: "%w" | plus: 0 -%}
+  {%- assign firstDay = first | date: "%j" | plus: 0 -%}
+  {%- assign dstStart = 7 | minus: weekday | modulo: 7 | plus: firstDay -%}
+  {%- capture last -%}{{ date.year }}-10-31{%- endcapture -%}
+  {%- assign weekday = last | date: "%w" | plus: 0 -%}
+  {%- assign dstEnd = last | date: "%j" | plus: 0 | minus: weekday -%}
+{%- endif -%}
+{%- if day >= dstStart and day < dstEnd -%}{%- assign offset = "-0700" -%}{%- else -%}{%- assign offset = "-0800" -%}{%- endif -%}
+
+{%- capture description -%}
+<p>{{ displayName }} was released on {{ isoDate | date: "%A, %-d %b %Y" }} and requires macOS {{ xcode.supportedOSRange.minimum.number }}+.</p>
+{%- assign download = xcode.links | where_exp: "link", "link.kind.name == 'Xcode'" | first -%}
+{%- if download -%}<p>It can be downloaded from <a href="{{ download.url }}">{{ download.url }}</a>.</p>{%- endif -%}
+{%- assign notes = xcode.links | where_exp: "link", "link.kind.name == 'Release Notes'" | first -%}
+{%- if notes -%}<p>Release notes are located at <a href="{{ notes.url }}">{{ notes.url }}</a>.</p>{%- endif -%}
+{%- if xcode.sdks -%}
+<p>The SDKs it contains are:<ul>
+  {%- for sdk in xcode.sdks -%}
+<li>{{ sdk.platform }}{% if sdk.version.number %} {{ sdk.version.number }}{% endif %}{% if sdk.version.build %} (Build {{ sdk.version.build }}){% endif %}</li>
+  {%- endfor -%}
+</ul></p>
+{%- endif -%}
+{%- if xcode.compilers -%}
+<p>The compilers it contains are:<ul>
+  {%- for compiler in xcode.compilers -%}
+<li>{{ compiler.name }}{% if compiler.version.number %} {{ compiler.version.number }}{% endif %}{% if compiler.version.build %} (Build {{ compiler.version.build }}){% endif %}</li>
+  {%- endfor -%}
+</ul></p>
+{%- endif -%}
+{%- endcapture -%}
+ <item>
+  <title>{{ displayName }}</title>
+  <link>https://xcodereleases.com</link>
+  <guid isPermaLink="false">https://xcodereleases.com/versions/xcode-{{ qualifier }}-{{ xcode.version.build }}-{{ isoDate }}</guid>
+  <pubDate>{{ isoDate | date: "%a, %-d %b %Y" }} 10:00:00 {{ offset }}</pubDate>
+  <description>{{ description | xml_escape }}</description>
+ </item>

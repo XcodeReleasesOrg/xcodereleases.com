@@ -734,6 +734,206 @@ code {
   }
 }
 
+// ---- API page ----
+
+.api-intro {
+  margin-bottom: 0;
+
+  p { margin: .25rem 0; }
+  code { background: rgba(255, 255, 255, .18); color: #fff; }
+}
+
+.api-lead { font-size: 1.125rem; font-weight: 600; }
+
+.api-heading { margin: 2.5rem 0 1rem; font-size: 1.25rem; font-weight: 600; }
+.api-subheading { margin: -.5rem 0 1rem; color: var(--muted); font-size: .9rem; }
+
+.api-endpoints {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: 1rem;
+}
+
+.api-endpoint {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .5rem;
+
+  h3 { margin: .25rem 0 0; font-size: 1.05rem; font-weight: 600; }
+
+  p {
+    flex: 1;
+    margin: 0;
+    color: var(--muted);
+    font-size: .875rem;
+    line-height: 1.55;
+  }
+}
+
+.api-endpoint-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  align-self: stretch;
+}
+
+.api-count { color: var(--muted); font-size: .75rem; }
+
+.api-endpoint-actions {
+  display: flex;
+  gap: .4rem;
+  margin-top: .25rem;
+
+  .ghost-button { @include centered-padding(.35rem, .6rem, $small-text-shift); font-size: .75rem; }
+}
+
+.api-format { min-height: 0; font-size: .68rem; }
+
+.api-format--json {
+  border-color: var(--release-border);
+  background: var(--release-bg);
+  color: var(--release-text);
+}
+
+.api-format--rss {
+  border-color: var(--beta-border);
+  background: var(--beta-bg);
+  color: var(--beta-text);
+}
+
+.api-format-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 1rem;
+}
+
+.api-objects { display: grid; gap: 1rem; min-width: 0; }
+
+.api-object {
+  scroll-margin-top: 1rem;
+
+  h3 { margin: 0; font-size: 1.05rem; }
+}
+
+.api-summary, .api-note { margin: .35rem 0 .75rem; color: var(--muted); font-size: .875rem; }
+.api-note { margin: .75rem 0 0; }
+
+
+// The same column widths in every table, so the field lists line up down the page.
+.api-fields {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .875rem;
+  table-layout: fixed;
+
+  th:nth-child(1) { width: 14rem; }
+  th:nth-child(2) { width: 8.5rem; }
+
+  th {
+    padding: .5rem .75rem;
+    background: var(--panel-muted);
+    color: var(--muted);
+    font-size: .7rem;
+    letter-spacing: .08em;
+    text-align: left;
+    text-transform: uppercase;
+  }
+
+  td {
+    padding: .6rem .75rem;
+    border-top: 1px solid var(--border);
+    line-height: 1.5;
+    vertical-align: top;
+  }
+
+  td:first-child { white-space: nowrap; }
+}
+
+.api-type {
+  color: var(--muted);
+  font-family: $mono;
+  font-size: .78rem;
+  white-space: nowrap;
+}
+
+.api-optional {
+  margin-left: .35rem;
+  padding: .05rem .4rem;
+  border-radius: 999px;
+  background: var(--subtle);
+  color: var(--muted);
+  font-size: .68rem;
+  font-weight: 600;
+}
+
+.api-json {
+  margin: 0;
+  padding: 1rem 1.25rem;
+  overflow: auto;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--panel-muted);
+  font-family: $mono;
+  font-size: .78rem;
+  line-height: 1.55;
+
+  .j-key { color: var(--link); }
+  .j-str { color: var(--identical-text); }
+  .j-num { color: var(--beta-text); }
+}
+
+// On phones each field becomes a block: name and type on one line, the description below.
+@media (max-width: 40rem) {
+  .api-fields {
+    thead { display: none; }
+
+    tr {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: .25rem .6rem;
+      padding: .6rem 0;
+      border-top: 1px solid var(--border);
+    }
+
+    td { padding: 0; border: 0; }
+    td:last-child { flex-basis: 100%; }
+  }
+}
+
+.api-intro a { color: #fff; }
+
+.api-swift-constant { color: var(--muted); font-size: .75rem; }
+
+.api-swift {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.25rem;
+
+  h3 { margin: 0 0 .5rem; font-size: .95rem; }
+  h3 + pre + h3 { margin-top: 1.25rem; }
+
+  .api-swift-text p { margin: 0 0 1rem; line-height: 1.6; }
+}
+
+.api-swift-urls th:nth-child(1) { width: 60%; }
+.api-swift-urls th:nth-child(2) { width: auto; }
+
+@media (min-width: 64rem) {
+  .api-endpoints { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .api-swift { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+  .api-format-layout { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
+
+  .api-example {
+    position: sticky;
+    top: 1rem;
+    max-height: calc(100vh - 2rem);
+    overflow: auto;
+  }
+}
+
 // ---- /alpha, which still uses _includes/xcode_row_beta.html and _includes/xcodereleases.js ----
 
 .align-center { text-align: center; }

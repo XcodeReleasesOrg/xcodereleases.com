@@ -1,0 +1,5 @@
+{%- comment -%}
+  Sets `released` to the public Xcodes in _data/api_1.json (release kinds "release" and "gm"), newest first.
+{%- endcomment -%}
+{%- assign publicKinds = "release,gm" | split: "," -%}
+{%- assign released = site.data.api_1 | where_exp: "xcode", "publicKinds contains xcode.releaseKind.name" -%}

@@ -1,0 +1,5 @@
+---
+layout: null
+---
+{%- include api_1_released.html -%}
+{{ released | jsonify }}

@@ -1,0 +1,5 @@
+---
+layout: null
+---
+{%- assign xcodes = site.data.api_1 | where_exp: "xcode", "xcode.isCurrent == true" -%}
+{{ xcodes | jsonify }}

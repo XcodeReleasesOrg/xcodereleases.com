@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+ <atom:link href="{{ page.url | absolute_url }}" rel="self" type="application/rss+xml" />
+ <title>Xcode Releases - {{ include.title }}</title>
+ <description>An updating RSS feed of the most recent releases of Xcode</description>
+ <link>https://xcodereleases.com</link>
+ <pubDate>{{ site.time | date_to_rfc822 }}</pubDate>
+ <ttl>60</ttl>
+{%- for xcode in include.xcodes %}
+{% include api_1_rss_item.html xcode=xcode %}
+{%- endfor %}
+</channel>
+</rss>

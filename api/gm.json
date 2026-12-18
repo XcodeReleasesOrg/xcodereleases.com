@@ -1,5 +1,0 @@
----
-layout: null
----
-{%- assign xcodes = site.data.releases | where: "version.release.gm", "true" -%}
-{{ xcodes | jsonify }}

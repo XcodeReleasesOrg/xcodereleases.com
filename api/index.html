@@ -1,0 +1,309 @@
+---
+layout: base
+title: Xcode Releases API
+description: Programmatic access to more than you ever wanted to know™
+---
+{%- assign allCount = site.data.api_1 | size -%}
+{%- include api_1_released.html -%}
+{%- assign releasedCount = released | size -%}
+{%- assign currentXcodes = site.data.api_1 | where_exp: "xcode", "xcode.isCurrent == true" -%}
+{%- assign currentCount = currentXcodes | size -%}
+<main class="api-page">
+  <section class="panel accent-card api-intro">
+    <p class="api-lead">The data behind xcodereleases.com, ready for your own tools and products.</p>
+    <p>Writing Swift? Check out the <a href="#swift">XcodeReleases package</a>, which decodes the JSON for you.</p>
+  </section>
+
+  <h2 class="api-heading">JSON</h2>
+  <div class="api-endpoints">
+  <article class="panel api-endpoint">
+    <div class="api-endpoint-top"><span class="badge api-format api-format--json">JSON</span><span class="api-count">{{ allCount }} {% if allCount == 1 %}entry{% else %}entries{% endif %}</span></div>
+    <h3>All releases</h3>
+    <p>Every known Xcode, including betas, release candidates, GM seeds and developer previews.</p>
+    <code>/api/1/all.json</code>
+    <span class="api-swift-constant">Swift: <code>XcodeReleases.allXcodesJSON</code></span>
+    <div class="api-endpoint-actions">
+      <button type="button" class="ghost-button" data-copy="https://xcodereleases.com/api/1/all.json">Copy URL</button>
+      <a class="ghost-button" href="/api/1/all.json">Open</a>
+    </div>
+  </article>
+  <article class="panel api-endpoint">
+    <div class="api-endpoint-top"><span class="badge api-format api-format--json">JSON</span><span class="api-count">{{ releasedCount }} {% if releasedCount == 1 %}entry{% else %}entries{% endif %}</span></div>
+    <h3>Public releases</h3>
+    <p>Only releases made available to the public: release kind <code>release</code> or <code>gm</code>.</p>
+    <code>/api/1/released.json</code>
+    <span class="api-swift-constant">Swift: <code>XcodeReleases.releasedXcodesJSON</code></span>
+    <div class="api-endpoint-actions">
+      <button type="button" class="ghost-button" data-copy="https://xcodereleases.com/api/1/released.json">Copy URL</button>
+      <a class="ghost-button" href="/api/1/released.json">Open</a>
+    </div>
+  </article>
+  <article class="panel api-endpoint">
+    <div class="api-endpoint-top"><span class="badge api-format api-format--json">JSON</span><span class="api-count">{{ currentCount }} {% if currentCount == 1 %}entry{% else %}entries{% endif %}</span></div>
+    <h3>Current releases</h3>
+    <p>The currently recommended Xcode versions, those with <code>isCurrent</code> set to <code>true</code>.</p>
+    <code>/api/1/current.json</code>
+    <span class="api-swift-constant">Swift: <code>XcodeReleases.currentXcodesJSON</code></span>
+    <div class="api-endpoint-actions">
+      <button type="button" class="ghost-button" data-copy="https://xcodereleases.com/api/1/current.json">Copy URL</button>
+      <a class="ghost-button" href="/api/1/current.json">Open</a>
+    </div>
+  </article>
+  </div>
+
+  <h2 class="api-heading">RSS</h2>
+  <div class="api-endpoints">
+  <article class="panel api-endpoint">
+    <div class="api-endpoint-top"><span class="badge api-format api-format--rss">RSS</span><span class="api-count">{{ allCount }} {% if allCount == 1 %}entry{% else %}entries{% endif %}</span></div>
+    <h3>All releases</h3>
+    <p>An RSS feed of every known Xcode. Each item's description summarizes the release.</p>
+    <code>/api/1/all.rss</code>
+    <div class="api-endpoint-actions">
+      <button type="button" class="ghost-button" data-copy="https://xcodereleases.com/api/1/all.rss">Copy URL</button>
+      <a class="ghost-button" href="/api/1/all.rss">Open</a>
+    </div>
+  </article>
+  <article class="panel api-endpoint">
+    <div class="api-endpoint-top"><span class="badge api-format api-format--rss">RSS</span><span class="api-count">{{ releasedCount }} {% if releasedCount == 1 %}entry{% else %}entries{% endif %}</span></div>
+    <h3>Public releases</h3>
+    <p>Like <code>all.rss</code>, but only public releases.</p>
+    <code>/api/1/released.rss</code>
+    <div class="api-endpoint-actions">
+      <button type="button" class="ghost-button" data-copy="https://xcodereleases.com/api/1/released.rss">Copy URL</button>
+      <a class="ghost-button" href="/api/1/released.rss">Open</a>
+    </div>
+  </article>
+  </div>
+
+  <h2 class="api-heading" id="swift">Swift package</h2>
+  <section class="panel api-swift">
+    <div class="api-swift-text">
+      <p>The <a href="https://github.com/xcodereleases/xcodereleases">XcodeReleases</a> Swift package has <code>Codable</code> types for this format and the URLs of the JSON endpoints. It doesn't download anything itself: fetch the JSON however you like and decode it as <code>XcodeReleases</code>.</p>
+      <table class="api-fields api-swift-urls">
+        <thead><tr><th>Property</th><th>Endpoint</th></tr></thead>
+        <tbody>
+          <tr><td><code>XcodeReleases.allXcodesJSON</code></td><td><a href="/api/1/all.json"><code>/api/1/all.json</code></a></td></tr>
+          <tr><td><code>XcodeReleases.releasedXcodesJSON</code></td><td><a href="/api/1/released.json"><code>/api/1/released.json</code></a></td></tr>
+          <tr><td><code>XcodeReleases.currentXcodesJSON</code></td><td><a href="/api/1/current.json"><code>/api/1/current.json</code></a></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="api-swift-code">
+      <h3>Add the package</h3>
+      <pre class="api-json">.package(url: "https://github.com/XcodeReleasesOrg/XcodeReleases.git"", from: "1.0.0")
+
+// In your target's dependencies:
+.product(name: "XcodeReleases", package: "XcodeReleases")</pre>
+      <h3>Decode an endpoint</h3>
+      <pre class="api-json">import Foundation
+import XcodeReleases
+
+let (data, _) = try await URLSession.shared.data(from: XcodeReleases.releasedXcodesJSON)
+let releases = try JSONDecoder().decode(XcodeReleases.self, from: data)
+
+if let latest = releases.xcodes.first {
+    print("Latest: \(latest.name) \(latest.version.number ?? "?")")
+}</pre>
+    </div>
+  </section>
+
+  <h2 class="api-heading" id="format">JSON format</h2>
+  <p class="api-subheading">Each JSON endpoint returns an array of <a href="#obj-xcode"><code>Xcode</code></a> objects.</p>
+  <div class="api-format-layout">
+    <div class="api-objects">
+    <section class="panel api-object" id="obj-xcode">
+      <h3><code>Xcode</code></h3>
+      <p class="api-summary">The data about one release of Xcode.</p>
+      <table class="api-fields">
+        <thead><tr><th>Field</th><th>Type</th><th>Description</th></tr></thead>
+        <tbody>
+        <tr><td><code>name</code></td><td class="api-type">string</td><td>Typically <code>"Xcode"</code>. Early versions were <code>"Xcode Tools"</code>; per-architecture downloads are named like <code>"Xcode (Apple Silicon)"</code>.</td></tr>
+        <tr><td><code>version</code></td><td class="api-type"><a href="#obj-version">Version</a></td><td>The Xcode version and build.</td></tr>
+        <tr><td><code>releaseKind</code></td><td class="api-type"><a href="#obj-releasekind">ReleaseKind</a></td><td>What kind of release this is.</td></tr>
+        <tr><td><code>releaseDate</code></td><td class="api-type"><a href="#obj-date">Date</a></td><td>The day this version was released.</td></tr>
+        <tr><td><code>supportedOSRange</code></td><td class="api-type"><a href="#obj-versionrange">VersionRange</a></td><td>The range of macOS versions that can run this Xcode.</td></tr>
+        <tr><td><code>isCurrent</code><span class="api-optional">optional</span></td><td class="api-type">boolean</td><td><code>true</code> for currently recommended versions; left out otherwise.</td></tr>
+        <tr><td><code>sdks</code><span class="api-optional">optional</span></td><td class="api-type">[<a href="#obj-sdk">SDK</a>]</td><td>The SDKs bundled with this Xcode.</td></tr>
+        <tr><td><code>compilers</code><span class="api-optional">optional</span></td><td class="api-type">[<a href="#obj-compiler">Compiler</a>]</td><td>The compilers bundled with this Xcode.</td></tr>
+        <tr><td><code>links</code><span class="api-optional">optional</span></td><td class="api-type">[<a href="#obj-link">Link</a>]</td><td>Downloads, release notes and simulator runtimes.</td></tr>
+        </tbody>
+      </table>
+      <p class="api-note">Optional keys are left out when there is no value. Ignore keys you don't know: more may be added.</p>
+    </section>
+    <section class="panel api-object" id="obj-version">
+      <h3><code>Version</code></h3>
+      <p class="api-summary">A version number, a build, or both.</p>
+      <table class="api-fields">
+        <thead><tr><th>Field</th><th>Type</th><th>Description</th></tr></thead>
+        <tbody>
+        <tr><td><code>number</code><span class="api-optional">optional</span></td><td class="api-type">string</td><td>Human-readable version. Ex: <code>"27.3"</code></td></tr>
+        <tr><td><code>build</code><span class="api-optional">optional</span></td><td class="api-type">string</td><td>Build string. Ex: <code>"27C47"</code></td></tr>
+        </tbody>
+      </table>
+      <p class="api-note">At least one of the two is always present.</p>
+    </section>
+    <section class="panel api-object" id="obj-versionrange">
+      <h3><code>VersionRange</code></h3>
+      <p class="api-summary">A range of versions, such as the macOS versions an Xcode runs on.</p>
+      <table class="api-fields">
+        <thead><tr><th>Field</th><th>Type</th><th>Description</th></tr></thead>
+        <tbody>
+        <tr><td><code>minimum</code></td><td class="api-type"><a href="#obj-version">Version</a></td><td>The oldest version in the range. Ex: <code>{"number": "26.6"}</code></td></tr>
+        <tr><td><code>maximum</code><span class="api-optional">optional</span></td><td class="api-type"><a href="#obj-version">Version</a></td><td>The newest version in the range. When it is left out, the range is open-ended: either still current, or the newest supported version is not known.</td></tr>
+        </tbody>
+      </table>
+      <p class="api-note">Today every <code>supportedOSRange</code> has only a <code>minimum</code>, although that may change as data is updated.</p>
+    </section>
+    <section class="panel api-object" id="obj-releasekind">
+      <h3><code>ReleaseKind</code></h3>
+      <p class="api-summary">Final release, beta, release candidate and so on.</p>
+      <table class="api-fields">
+        <thead><tr><th>Field</th><th>Type</th><th>Description</th></tr></thead>
+        <tbody>
+        <tr><td><code>name</code></td><td class="api-type">string</td><td><code>"release"</code>, <code>"gm"</code>, <code>"gmSeed"</code>, <code>"rc"</code>, <code>"beta"</code> or <code>"dp"</code>.</td></tr>
+        <tr><td><code>number</code><span class="api-optional">optional</span></td><td class="api-type">integer</td><td>Which beta, seed, RC or preview. Left out for <code>"release"</code> and <code>"gm"</code>.</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="panel api-object" id="obj-date">
+      <h3><code>Date</code></h3>
+      <p class="api-summary">A Gregorian day.</p>
+      <table class="api-fields">
+        <thead><tr><th>Field</th><th>Type</th><th>Description</th></tr></thead>
+        <tbody>
+        <tr><td><code>year</code></td><td class="api-type">integer</td><td>Ex: <code>2026</code></td></tr>
+        <tr><td><code>month</code></td><td class="api-type">integer</td><td>1–12</td></tr>
+        <tr><td><code>day</code></td><td class="api-type">integer</td><td>1–31</td></tr>
+        </tbody>
+      </table>
+      <p class="api-note">This value should always be interpreted using the Gregorian calendar configured to the <code>America/Los_Angeles</code> timezone. If your usage also requires a time of day, use 10:00 AM local time.</p>
+    </section>
+    <section class="panel api-object" id="obj-sdk">
+      <h3><code>SDK</code></h3>
+      <p class="api-summary">An SDK bundled with Xcode.</p>
+      <table class="api-fields">
+        <thead><tr><th>Field</th><th>Type</th><th>Description</th></tr></thead>
+        <tbody>
+        <tr><td><code>platform</code></td><td class="api-type">string</td><td><code>"iOS"</code>, <code>"macOS"</code>, <code>"tvOS"</code>, <code>"watchOS"</code> or <code>"visionOS"</code>.</td></tr>
+        <tr><td><code>version</code></td><td class="api-type"><a href="#obj-version">Version</a></td><td>The SDK's version and build.</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="panel api-object" id="obj-compiler">
+      <h3><code>Compiler</code></h3>
+      <p class="api-summary">A compiler bundled with Xcode.</p>
+      <table class="api-fields">
+        <thead><tr><th>Field</th><th>Type</th><th>Description</th></tr></thead>
+        <tbody>
+        <tr><td><code>name</code></td><td class="api-type">string</td><td><code>"swift"</code>, <code>"clang"</code>, <code>"llvm"</code>, <code>"llvm_gcc"</code> or <code>"gcc"</code>.</td></tr>
+        <tr><td><code>version</code></td><td class="api-type"><a href="#obj-version">Version</a></td><td>The compiler's version and build.</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="panel api-object" id="obj-link">
+      <h3><code>Link</code></h3>
+      <p class="api-summary">A download or a document.</p>
+      <table class="api-fields">
+        <thead><tr><th>Field</th><th>Type</th><th>Description</th></tr></thead>
+        <tbody>
+        <tr><td><code>url</code></td><td class="api-type">string</td><td>Where the link points.</td></tr>
+        <tr><td><code>kind</code></td><td class="api-type">object</td><td><code>name</code>: <code>"Xcode"</code>, <code>"Release Notes"</code> or <code>"Simulator Runtime"</code>; simulator runtimes also have a <code>platform</code>.</td></tr>
+        <tr><td><code>sizeInBytes</code><span class="api-optional">optional</span></td><td class="api-type">integer</td><td>Size of the download.</td></tr>
+        <tr><td><code>checksums</code><span class="api-optional">optional</span></td><td class="api-type">object</td><td>Currently one key, <code>sha1</code>, a hexadecimal digest.</td></tr>
+        <tr><td><code>architectures</code><span class="api-optional">optional</span></td><td class="api-type">[string]</td><td>CPU architectures. Ex: <code>["arm64", "x86_64"]</code></td></tr>
+        </tbody>
+      </table>
+      <p class="api-note">Some versions may have more than one <code>"Xcode"</code> link, in the case where the same version was provided in multiple formats (such as <code>xip</code> and <code>aea</code>).</p>
+    </section>
+    </div>
+    <aside class="panel api-object api-example">
+      <h3>Example</h3>
+      <p class="api-summary">One <code>Xcode</code> entry, shortened.</p>
+      <pre class="api-json">{
+  <span class="j-key">&quot;name&quot;</span>: <span class="j-str">&quot;Xcode&quot;</span>,
+  <span class="j-key">&quot;version&quot;</span>: {
+    <span class="j-key">&quot;build&quot;</span>: <span class="j-str">&quot;27C47&quot;</span>,
+    <span class="j-key">&quot;number&quot;</span>: <span class="j-str">&quot;27.3&quot;</span>
+  },
+  <span class="j-key">&quot;releaseKind&quot;</span>: {
+    <span class="j-key">&quot;name&quot;</span>: <span class="j-str">&quot;release&quot;</span>
+  },
+  <span class="j-key">&quot;releaseDate&quot;</span>: {
+    <span class="j-key">&quot;day&quot;</span>: <span class="j-num">14</span>,
+    <span class="j-key">&quot;month&quot;</span>: <span class="j-num">12</span>,
+    <span class="j-key">&quot;year&quot;</span>: <span class="j-num">2026</span>
+  },
+  <span class="j-key">&quot;supportedOSRange&quot;</span>: {
+    <span class="j-key">&quot;minimum&quot;</span>: {
+      <span class="j-key">&quot;number&quot;</span>: <span class="j-str">&quot;26.6&quot;</span>
+    }
+  },
+  <span class="j-key">&quot;isCurrent&quot;</span>: <span class="j-num">true</span>,
+  <span class="j-key">&quot;sdks&quot;</span>: [
+    {
+      <span class="j-key">&quot;platform&quot;</span>: <span class="j-str">&quot;macOS&quot;</span>,
+      <span class="j-key">&quot;version&quot;</span>: {
+        <span class="j-key">&quot;build&quot;</span>: <span class="j-str">&quot;26C57&quot;</span>,
+        <span class="j-key">&quot;number&quot;</span>: <span class="j-str">&quot;27.3&quot;</span>
+      }
+    },
+    {
+      <span class="j-key">&quot;platform&quot;</span>: <span class="j-str">&quot;iOS&quot;</span>,
+      <span class="j-key">&quot;version&quot;</span>: {
+        <span class="j-key">&quot;build&quot;</span>: <span class="j-str">&quot;24C60&quot;</span>,
+        <span class="j-key">&quot;number&quot;</span>: <span class="j-str">&quot;27.3&quot;</span>
+      }
+    }
+  ],
+  <span class="j-key">&quot;compilers&quot;</span>: [
+    {
+      <span class="j-key">&quot;name&quot;</span>: <span class="j-str">&quot;clang&quot;</span>,
+      <span class="j-key">&quot;version&quot;</span>: {
+        <span class="j-key">&quot;build&quot;</span>: <span class="j-str">&quot;2100.5.3.3&quot;</span>,
+        <span class="j-key">&quot;number&quot;</span>: <span class="j-str">&quot;21.0.0&quot;</span>
+      }
+    },
+    {
+      <span class="j-key">&quot;name&quot;</span>: <span class="j-str">&quot;swift&quot;</span>,
+      <span class="j-key">&quot;version&quot;</span>: {
+        <span class="j-key">&quot;build&quot;</span>: <span class="j-str">&quot;6.4.4.3.6&quot;</span>,
+        <span class="j-key">&quot;number&quot;</span>: <span class="j-str">&quot;6.4.4&quot;</span>
+      }
+    }
+  ],
+  <span class="j-key">&quot;links&quot;</span>: [
+    {
+      <span class="j-key">&quot;architectures&quot;</span>: [
+        <span class="j-str">&quot;arm64&quot;</span>
+      ],
+      <span class="j-key">&quot;checksums&quot;</span>: {
+        <span class="j-key">&quot;sha1&quot;</span>: <span class="j-str">&quot;fcff971a9c3737d807eca5d1ee96dca1606b2544&quot;</span>
+      },
+      <span class="j-key">&quot;kind&quot;</span>: {
+        <span class="j-key">&quot;name&quot;</span>: <span class="j-str">&quot;Xcode&quot;</span>
+      },
+      <span class="j-key">&quot;sizeInBytes&quot;</span>: <span class="j-num">2072504600</span>,
+      <span class="j-key">&quot;url&quot;</span>: <span class="j-str">&quot;https://download.developer.apple.com/Developer_Tools/Xcode_27.3/Xcode_27.3.xip&quot;</span>
+    },
+    {
+      <span class="j-key">&quot;kind&quot;</span>: {
+        <span class="j-key">&quot;name&quot;</span>: <span class="j-str">&quot;Release Notes&quot;</span>
+      },
+      <span class="j-key">&quot;url&quot;</span>: <span class="j-str">&quot;https://developer.apple.com/documentation/xcode-release-notes/xcode-27_3-release-notes&quot;</span>
+    }
+  ]
+}</pre>
+    </aside>
+  </div>
+</main>
+
+<script>
+  document.querySelectorAll("[data-copy]").forEach(function (button) {
+    button.addEventListener("click", function () {
+      navigator.clipboard.writeText(button.dataset.copy).then(function () {
+        button.textContent = "Copied";
+        setTimeout(function () { button.textContent = "Copy URL"; }, 1200);
+      });
+    });
+  });
+</script>
