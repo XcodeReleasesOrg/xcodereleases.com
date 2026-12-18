@@ -1,0 +1,10 @@
+{%- comment -%}
+  A download size in decimal units, like Finder shows it: "2.1 GB", "390 MB".
+  Pass bytes=<integer>.
+{%- endcomment -%}
+{%- assign bytes = include.bytes | plus: 0 -%}
+{%- if bytes >= 999500000 -%}
+{{ bytes | divided_by: 1000000000.0 | round: 1 }}&nbsp;GB
+{%- else -%}
+{{ bytes | divided_by: 1000000.0 | round }}&nbsp;MB
+{%- endif -%}

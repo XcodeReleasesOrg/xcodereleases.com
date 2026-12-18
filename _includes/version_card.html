@@ -22,7 +22,7 @@
     </p>
     <p class="version-links">
       {%- if release.links.download.url %}
-      <a class="download-link" href="https://developer.apple.com/services-account/download?path={{ release.links.download.url | replace_first: "https://download.developer.apple.com", "" }}" aria-label="Download {{ release.name }} {{ release.version.number }} {{ label }}"><svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg>Download</a>
+      <a class="download-link" href="https://developer.apple.com/services-account/download?path={{ release.links.download.url | replace_first: "https://download.developer.apple.com", "" }}" aria-label="Download {{ release.name }} {{ release.version.number }} {{ label }}{% if release.links.download.size %}, {% include file_size.html bytes=release.links.download.size %}{% endif %}"><svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg>Download{% if release.links.download.size %}<span class="download-size">{% include file_size.html bytes=release.links.download.size %}</span>{% endif %}</a>
       {%- endif %}
       {%- if release.links.notes.url %}
       <a class="notes-link" href="{{ release.links.notes.url }}" aria-label="{{ release.name }} {{ release.version.number }} {{ label }} release notes"><svg class="icon" aria-hidden="true"><use href="#icon-notes"></use></svg>Release notes</a>

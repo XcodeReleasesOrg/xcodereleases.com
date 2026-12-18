@@ -40,7 +40,10 @@
   </td>
   <td data-column="download">
   {%- if release.links.download.url -%}
-    <a class="download-link" href="https://developer.apple.com/services-account/download?path={{ release.links.download.url | replace_first: "https://download.developer.apple.com", "" }}" aria-label="Download {{ displayName | escape }}"><svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg>Download</a>
+    <a class="download-link" href="https://developer.apple.com/services-account/download?path={{ release.links.download.url | replace_first: "https://download.developer.apple.com", "" }}" aria-label="Download {{ displayName | escape }}{% if release.links.download.size %}, {% include file_size.html bytes=release.links.download.size %}{% endif %}"><svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg>Download</a>
+    {%- if release.links.download.size -%}
+    <div class="download-size">{% include file_size.html bytes=release.links.download.size %}</div>
+    {%- endif -%}
     {%- if release.links.download.architectures -%}
     <div class="archs">{% for arch in release.links.download.architectures %}<span class="pill-arch">{{ arch }}</span>{% endfor %}</div>
     {%- endif -%}

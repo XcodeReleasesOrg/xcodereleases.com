@@ -664,6 +664,7 @@ code {
   .product { margin-top: .25rem; color: var(--muted); font-size: .75rem; }
   .date { margin-bottom: .5rem; font-weight: 600; white-space: nowrap; }
   .archs { margin-top: .5rem; }
+  .download-size { margin-top: .35rem; color: var(--muted); font-size: .75rem; white-space: nowrap; }
 
   @each $column in version, release, build, requires, swift, sdks, download, notes {
     &.hide-#{$column} [data-column="#{$column}"] { display: none; }
@@ -684,6 +685,8 @@ code {
 
 .download-link {
   background: var(--accent);
+
+  .download-size { font-weight: 400; opacity: .8; }
   box-shadow: 0 1px 3px rgba(0, 0, 0, .1);
   color: #fff;
 
