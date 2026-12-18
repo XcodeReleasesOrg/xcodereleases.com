@@ -37,6 +37,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2072504600,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_27.3/Xcode_27.3.xip"
       },
       "notes" : {
@@ -137,6 +138,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2072504600,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_27.3_Release_Candidate/Xcode_27.3_Release_Candidate.xip"
       },
       "notes" : {
@@ -237,6 +239,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2078193925,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_27.3_beta_2/Xcode_27.3_beta_2.xip"
       },
       "notes" : {
@@ -337,6 +340,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2075401264,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_27.3_beta/Xcode_27.3_beta.xip"
       },
       "notes" : {
@@ -437,6 +441,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2045843072,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_27.2/Xcode_27.2.xip"
       },
       "notes" : {
@@ -537,6 +542,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2047348156,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_27.2_Release_Candidate/Xcode_27.2_Release_Candidate.xip"
       },
       "notes" : {
@@ -637,6 +643,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2027369056,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_27.1/Xcode_27.1.xip"
       },
       "notes" : {
@@ -737,6 +744,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2042749226,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_27.2_beta_3/Xcode_27.2_beta_3.xip"
       },
       "notes" : {
@@ -837,6 +845,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2027369056,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_27.1_Release_Candidate/Xcode_27.1_Release_Candidate.xip"
       },
       "notes" : {
@@ -937,6 +946,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2036363563,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_27.2_beta_2/Xcode_27.2_beta_2.xip"
       },
       "notes" : {
@@ -1037,6 +1047,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2027292809,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_27.1_beta/Xcode_27.1_beta.xip"
       },
       "notes" : {
@@ -1137,6 +1148,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2019135860,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_27.2_beta/Xcode_27.2_beta.xip"
       },
       "notes" : {
@@ -1237,6 +1249,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2014229334,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_27/Xcode_27.xip"
       },
       "notes" : {
@@ -1337,6 +1350,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2014229334,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_27_Release_Candidate/Xcode_27_Release_Candidate.xip"
       },
       "notes" : {
@@ -1437,6 +1451,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 1985513566,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_27_beta_6/Xcode_27_beta_6.xip"
       },
       "notes" : {
@@ -1537,6 +1552,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 1976856184,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_27_beta_5/Xcode_27_beta_5.xip"
       },
       "notes" : {
@@ -1637,6 +1653,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 1974543568,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_27_beta_4/Xcode_27_beta_4.xip"
       },
       "notes" : {
@@ -1737,6 +1754,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 1966574894,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_27_beta_3/Xcode_27_beta_3.xip"
       },
       "notes" : {
@@ -1837,6 +1855,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 1966096310,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_27_beta_2/Xcode_27_beta_2.xip"
       },
       "notes" : {
@@ -1937,6 +1956,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 1946061496,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_27_beta/Xcode_27_beta.xip"
       },
       "notes" : {
@@ -2037,6 +2057,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2318258791,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.6/Xcode_26.6_Apple_silicon.xip"
       },
       "notes" : {
@@ -2138,6 +2159,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2965708631,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.6/Xcode_26.6_Universal.xip"
       },
       "notes" : {
@@ -2238,6 +2260,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2318258791,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.6_Release_Candidate_2/Xcode_26.6_Release_Candidate_2_Apple_silicon.xip"
       },
       "notes" : {
@@ -2339,6 +2362,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2965708631,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.6_Release_Candidate_2/Xcode_26.6_Release_Candidate_2_Universal.xip"
       },
       "notes" : {
@@ -2439,6 +2463,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2319982846,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.6_Release_Candidate/Xcode_26.6_Release_Candidate_Apple_silicon.xip"
       },
       "notes" : {
@@ -2540,6 +2565,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2965040912,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.6_Release_Candidate/Xcode_26.6_Release_Candidate_Universal.xip"
       },
       "notes" : {
@@ -2640,6 +2666,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2316428058,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.5/Xcode_26.5_Apple_silicon.xip"
       },
       "notes" : {
@@ -2741,6 +2768,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2962751016,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.5/Xcode_26.5_Universal.xip"
       },
       "notes" : {
@@ -2841,6 +2869,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2316428058,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.5_Release_Candidate/Xcode_26.5_Release_Candidate_Apple_silicon.xip"
       },
       "notes" : {
@@ -2942,6 +2971,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2962751016,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.5_Release_Candidate/Xcode_26.5_Release_Candidate_Universal.xip"
       },
       "notes" : {
@@ -3042,6 +3072,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2326399586,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.5_beta_3/Xcode_26.5_beta_3_Apple_silicon.xip"
       },
       "notes" : {
@@ -3143,6 +3174,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2965840408,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.5_beta_3/Xcode_26.5_beta_3_Universal.xip"
       },
       "notes" : {
@@ -3243,6 +3275,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2311684752,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.4.1/Xcode_26.4.1_Apple_silicon.xip"
       },
       "notes" : {
@@ -3344,6 +3377,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2959164781,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.4.1/Xcode_26.4.1_Universal.xip"
       },
       "notes" : {
@@ -3444,6 +3478,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2318880128,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.5_beta_2/Xcode_26.5_beta_2_Apple_silicon.xip"
       },
       "notes" : {
@@ -3545,6 +3580,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2970646415,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.5_beta_2/Xcode_26.5_beta_2_Universal.xip"
       },
       "notes" : {
@@ -3645,6 +3681,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2318370218,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.5_beta/Xcode_26.5_beta_Apple_silicon.xip"
       },
       "notes" : {
@@ -3746,6 +3783,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2967880020,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.5_beta/Xcode_26.5_beta_Universal.xip"
       },
       "notes" : {
@@ -3846,6 +3884,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2315156486,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.4/Xcode_26.4_Apple_silicon.xip"
       },
       "notes" : {
@@ -3947,6 +3986,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2959117539,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.4/Xcode_26.4_Universal.xip"
       },
       "notes" : {
@@ -4047,6 +4087,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2315156486,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.4_Release_Candidate/Xcode_26.4_Release_Candidate_Apple_silicon.xip"
       },
       "notes" : {
@@ -4148,6 +4189,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2959117539,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.4_Release_Candidate/Xcode_26.4_Release_Candidate_Universal.xip"
       },
       "notes" : {
@@ -4248,6 +4290,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2314075919,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.4_beta_3/Xcode_26.4_beta_3_Apple_silicon.xip"
       },
       "notes" : {
@@ -4349,6 +4392,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2963875516,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.4_beta_3/Xcode_26.4_beta_3_Universal.xip"
       },
       "notes" : {
@@ -4449,6 +4493,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2267146666,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.3/Xcode_26.3_Apple_silicon.xip"
       },
       "notes" : {
@@ -4550,6 +4595,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2871807039,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.3/Xcode_26.3_Universal.xip"
       },
       "notes" : {
@@ -4650,6 +4696,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2311585098,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.4_beta_2/Xcode_26.4_beta_2_Apple_silicon.xip"
       },
       "notes" : {
@@ -4751,6 +4798,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2968616671,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.4_beta_2/Xcode_26.4_beta_2_Universal.xip"
       },
       "notes" : {
@@ -4851,6 +4899,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2263233523,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.3_Release_Candidate_2/Xcode_26.3_Release_Candidate_2_Apple_silicon.xip"
       },
       "notes" : {
@@ -4952,6 +5001,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2867986926,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.3_Release_Candidate_2/Xcode_26.3_Release_Candidate_2_Universal.xip"
       },
       "notes" : {
@@ -5052,6 +5102,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2304595665,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.4_beta/Xcode_26.4_beta_Apple_silicon.xip"
       },
       "notes" : {
@@ -5153,6 +5204,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2960983707,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.4_beta/Xcode_26.4_beta_Universal.xip"
       },
       "notes" : {
@@ -5253,6 +5305,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2260425957,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.3_Release_Candidate/Xcode_26.3_Release_Candidate_Apple_silicon.xip"
       },
       "notes" : {
@@ -5354,6 +5407,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2869808891,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.3_Release_Candidate/Xcode_26.3_Release_Candidate_Universal.xip"
       },
       "notes" : {
@@ -5454,6 +5508,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2253037901,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.2/Xcode_26.2_Apple_silicon.xip"
       },
       "notes" : {
@@ -5555,6 +5610,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2860516795,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.2/Xcode_26.2_Universal.xip"
       },
       "notes" : {
@@ -5655,6 +5711,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2255074013,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.2_Release_Candidate/Xcode_26.2_Release_Candidate_Apple_silicon.xip"
       },
       "notes" : {
@@ -5756,6 +5813,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2859913217,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.2_Release_Candidate/Xcode_26.2_Release_Candidate_Universal.xip"
       },
       "notes" : {
@@ -5856,6 +5914,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2253872500,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.2_beta_2/Xcode_26.2_beta_2_Apple_silicon.xip"
       },
       "notes" : {
@@ -5957,6 +6016,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2848119587,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.2_beta_2/Xcode_26.2_beta_2_Universal.xip"
       },
       "notes" : {
@@ -6058,6 +6118,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2862402739,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.1.1/Xcode_26.1.1_Universal.xip"
       },
       "notes" : {
@@ -6158,6 +6219,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2259523057,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.1.1/Xcode_26.1.1_Apple_silicon.xip"
       },
       "notes" : {
@@ -6259,6 +6321,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2856277850,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.2_beta/Xcode_26.2_beta_Universal.xip"
       },
       "notes" : {
@@ -6359,6 +6422,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2253742237,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.2_beta/Xcode_26.2_beta_Apple_silicon.xip"
       },
       "notes" : {
@@ -6460,6 +6524,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2859191961,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.1/Xcode_26.1_Universal.xip"
       },
       "notes" : {
@@ -6560,6 +6625,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2256432242,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.1/Xcode_26.1_Apple_silicon.xip"
       },
       "notes" : {
@@ -6661,6 +6727,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2861733387,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.1_Release_Candidate/Xcode_26.1_Release_Candidate_Universal.xip"
       },
       "notes" : {
@@ -6761,6 +6828,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2257912491,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.1_Release_Candidate/Xcode_26.1_Release_Candidate_Apple_silicon.xip"
       },
       "notes" : {
@@ -6862,6 +6930,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2876135853,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.1_beta_3/Xcode_26.1_beta_3_Universal.xip"
       },
       "notes" : {
@@ -6962,6 +7031,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2270558012,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.1_beta_3/Xcode_26.1_beta_3_Apple_silicon.xip"
       },
       "notes" : {
@@ -7063,6 +7133,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2854220458,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.1_beta_2/Xcode_26.1_beta_2_Universal.xip"
       },
       "notes" : {
@@ -7163,6 +7234,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2253433500,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.1_beta_2/Xcode_26.1_beta_2_Apple_silicon.xip"
       },
       "notes" : {
@@ -7264,6 +7336,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2831119157,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.1_beta/Xcode_26.1_beta_Universal.xip"
       },
       "notes" : {
@@ -7364,6 +7437,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2234379303,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.1_beta/Xcode_26.1_beta_Apple_silicon.xip"
       },
       "notes" : {
@@ -7465,6 +7539,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2826766338,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.0.1/Xcode_26.0.1_Universal.xip"
       },
       "notes" : {
@@ -7565,6 +7640,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2229166021,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26.0.1/Xcode_26.0.1_Apple_silicon.xip"
       },
       "notes" : {
@@ -7666,6 +7742,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2827013395,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26/Xcode_26_Universal.xip"
       },
       "notes" : {
@@ -7766,6 +7843,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2230256043,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26/Xcode_26_Apple_silicon.xip"
       },
       "notes" : {
@@ -7867,6 +7945,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2825647808,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26_Release_Candidate/Xcode_26_Release_Candidate_Universal.xip"
       },
       "notes" : {
@@ -7967,6 +8046,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2227230516,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26_Release_Candidate/Xcode_26_Release_Candidate_Apple_silicon.xip"
       },
       "notes" : {
@@ -8068,6 +8148,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2795334174,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26_beta_7/Xcode_26_beta_7_Universal.xip"
       },
       "notes" : {
@@ -8168,6 +8249,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2201919795,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26_beta_7/Xcode_26_beta_7_Apple_silicon.xip"
       },
       "notes" : {
@@ -8269,6 +8351,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2797555000,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26_beta_6/Xcode_26_beta_6_Universal.xip"
       },
       "notes" : {
@@ -8369,6 +8452,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2205618535,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26_beta_6/Xcode_26_beta_6_Apple_silicon.xip"
       },
       "notes" : {
@@ -8470,6 +8554,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2805090146,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26_beta_5/Xcode_26_beta_5_Universal.xip"
       },
       "notes" : {
@@ -8570,6 +8655,7 @@
         "architectures" : [
           "arm64"
         ],
+        "size" : 2203920520,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26_beta_5/Xcode_26_beta_5_Apple_silicon.xip"
       },
       "notes" : {
@@ -8671,6 +8757,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2824773004,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26_beta_4/Xcode_26_beta_4.xip"
       },
       "notes" : {
@@ -8772,6 +8859,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2885936016,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26_beta_3/Xcode_26_beta_3.xip"
       },
       "notes" : {
@@ -8873,6 +8961,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2936093213,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26_beta_2/Xcode_26_beta_2.xip"
       },
       "notes" : {
@@ -8974,6 +9063,7 @@
           "arm64",
           "x86_64"
         ],
+        "size" : 2915448386,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_26_beta/Xcode_26_beta.xip"
       },
       "notes" : {
@@ -9071,6 +9161,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3036085732,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_16.4/Xcode_16.4.xip"
       },
       "notes" : {
@@ -9168,6 +9259,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3036085732,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_16.4_Release_Candidate/Xcode_16.4_Release_Candidate.xip"
       },
       "notes" : {
@@ -9265,6 +9357,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3033064447,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_16.4_beta/Xcode_16.4_beta.xip"
       },
       "notes" : {
@@ -9362,6 +9455,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3130585192,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_16.3/Xcode_16.3.xip"
       },
       "notes" : {
@@ -9459,6 +9553,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3130585192,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_16.3_Release_Candidate_2/Xcode_16.3_Release_Candidate_2.xip"
       },
       "notes" : {
@@ -9556,6 +9651,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3127451983,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_16.3_Release_Candidate/Xcode_16.3_Release_Candidate.xip"
       },
       "notes" : {
@@ -9653,6 +9749,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3109381374,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_16.3_beta_3/Xcode_16.3_beta_3.xip"
       },
       "notes" : {
@@ -9750,6 +9847,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3121139305,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_16.3_beta_2/Xcode_16.3_beta_2.xip"
       },
       "notes" : {
@@ -9847,6 +9945,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3120224678,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_16.3_beta/Xcode_16.3_beta.xip"
       },
       "notes" : {
@@ -9944,6 +10043,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2969019672,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_16.2/Xcode_16.2.xip"
       },
       "notes" : {
@@ -10041,6 +10141,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2969004274,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_16.2_Release_Candidate/Xcode_16.2_Release_Candidate.xip"
       },
       "notes" : {
@@ -10138,6 +10239,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2939716442,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_16.2_beta_3/Xcode_16.2_beta_3.xip"
       },
       "notes" : {
@@ -10235,6 +10337,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2862221436,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_16.2_beta_2/Xcode_16.2_beta_2.xip"
       },
       "notes" : {
@@ -10332,6 +10435,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2871930297,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_16.1/Xcode_16.1.xip"
       },
       "notes" : {
@@ -10429,6 +10533,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2865851655,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_16.2_beta_1/Xcode_16.2_beta_1.xip"
       },
       "notes" : {
@@ -10526,6 +10631,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2871930297,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_16.1_Release_Candidate/Xcode_16.1_Release_Candidate.xip"
       },
       "notes" : {
@@ -10623,6 +10729,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2868956898,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_16.1_beta_3/Xcode_16.1_beta_3.xip"
       },
       "notes" : {
@@ -10720,6 +10827,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2865420329,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_16.1_beta_2/Xcode_16.1_beta_2.xip"
       },
       "notes" : {
@@ -10817,6 +10925,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2937846093,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_16/Xcode_16.xip"
       },
       "notes" : {
@@ -10914,6 +11023,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2937818960,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_16_Release_Candidate/Xcode_16_Release_Candidate.xip"
       },
       "notes" : {
@@ -11011,6 +11121,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2839182249,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_16_beta_6/Xcode_16_beta_6.xip"
       },
       "notes" : {
@@ -11108,6 +11219,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2832649480,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_16.1_beta/Xcode_16.1_beta.xip"
       },
       "notes" : {
@@ -11205,6 +11317,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2830217705,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_16_beta_5/Xcode_16_beta_5.xip"
       },
       "notes" : {
@@ -11302,6 +11415,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2825854147,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_16_beta_4/Xcode_16_beta_4.xip"
       },
       "notes" : {
@@ -11399,6 +11513,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2817719789,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_16_beta_3/Xcode_16_beta_3.xip"
       },
       "notes" : {
@@ -11496,6 +11611,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2812675760,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_16_beta_2/Xcode_16_beta_2.xip"
       },
       "notes" : {
@@ -11593,6 +11709,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2818926878,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_16_beta/Xcode_16_beta.xip"
       },
       "notes" : {
@@ -11690,6 +11807,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3427679872,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_15.4/Xcode_15.4.xip"
       },
       "notes" : {
@@ -11787,6 +11905,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3427583559,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_15.4_Release_Candidate/Xcode_15.4_Release_Candidate.xip"
       },
       "notes" : {
@@ -11884,6 +12003,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3404950447,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_15.4_beta/Xcode_15.4_beta.xip"
       },
       "notes" : {
@@ -11981,6 +12101,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3399036468,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_15.3/Xcode_15.3.xip"
       },
       "notes" : {
@@ -12078,6 +12199,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3399036468,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_15.3_Release_Candidate_2/Xcode_15.3_Release_Candidate_2.xip"
       },
       "notes" : {
@@ -12175,6 +12297,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3401252732,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_15.3_Release_Candidate/Xcode_15.3_Release_Candidate.xip"
       },
       "notes" : {
@@ -12272,6 +12395,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3409328169,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_15.3_beta_3/Xcode_15.3_beta_3.xip"
       },
       "notes" : {
@@ -12369,6 +12493,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3407073624,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_15.3_beta_2/Xcode_15.3_beta_2.xip"
       },
       "notes" : {
@@ -12466,6 +12591,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3408100382,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_15.3_beta/Xcode_15.3_beta.xip"
       },
       "notes" : {
@@ -12563,6 +12689,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3355129366,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_15.2/Xcode_15.2.xip"
       },
       "notes" : {
@@ -12660,6 +12787,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3351705296,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_15.2_beta/Xcode_15.2_beta.xip"
       },
       "notes" : {
@@ -12757,6 +12885,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3136517686,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_15.1/Xcode_15.1.xip"
       },
       "notes" : {
@@ -12845,6 +12974,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3136517686,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_15.1_Release_Candidate/Xcode_15.1_Release_Candidate.xip"
       },
       "notes" : {
@@ -12933,6 +13063,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3356589761,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_15.1_beta_3/Xcode_15.1_beta_3.xip"
       },
       "notes" : {
@@ -13030,6 +13161,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3419004678,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_15.1_beta_2/Xcode_15.1_beta_2.xip"
       },
       "notes" : {
@@ -13127,6 +13259,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3183641115,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_15.0.1/Xcode_15.0.1.xip"
       },
       "notes" : {
@@ -13215,6 +13348,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3183641115,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_15.0.1_Release_Candidate/Xcode_15.0.1_Release_Candidate.xip"
       },
       "notes" : {
@@ -13303,6 +13437,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3415175674,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_15.1_beta/Xcode_15.1_beta.xip"
       },
       "notes" : {
@@ -13400,6 +13535,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3179520441,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_15/Xcode_15.xip"
       },
       "notes" : {
@@ -13488,6 +13624,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3179520441,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_15_Release_Candidate/Xcode_15_Release_Candidate.xip"
       },
       "notes" : {
@@ -13576,6 +13713,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3349418627,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_15_beta_8/Xcode_15_beta_8.xip"
       },
       "notes" : {
@@ -13673,6 +13811,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3356164356,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_15_beta_7/Xcode_15_beta_7.xip"
       },
       "notes" : {
@@ -13770,6 +13909,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3406041544,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_15_beta_6/Xcode_15_beta_6.xip"
       },
       "notes" : {
@@ -13867,6 +14007,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3402517894,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_15_beta_5/Xcode_15_beta_5.xip"
       },
       "notes" : {
@@ -13964,6 +14105,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3351367364,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_15_beta_4/Xcode_15_beta_4.xip"
       },
       "notes" : {
@@ -14061,6 +14203,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3330874796,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_15_beta_3/Xcode_15_beta_3.xip"
       },
       "notes" : {
@@ -14158,6 +14301,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3315110739,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_15_beta_2/Xcode_15_beta_2.xip"
       },
       "notes" : {
@@ -14255,6 +14399,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3090276981,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_15_beta/Xcode_15_beta.xip"
       },
       "notes" : {
@@ -14343,6 +14488,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7529909045,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_14.3.1/Xcode_14.3.1.xip"
       },
       "notes" : {
@@ -14431,6 +14577,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7529210308,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_14.3.1_Release_Candidate/Xcode_14.3.1_Release_Candidate.xip"
       },
       "notes" : {
@@ -14519,6 +14666,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7528750442,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_14.3/Xcode_14.3.xip"
       },
       "notes" : {
@@ -14607,6 +14755,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7528750442,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_14.3_Release_Candidate_2/Xcode_14.3_Release_Candidate_2.xip"
       },
       "notes" : {
@@ -14695,6 +14844,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7527491653,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_14.3_Release_Candidate/Xcode_14.3_Release_Candidate.xip"
       },
       "notes" : {
@@ -14783,6 +14933,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7493123602,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_14.3_beta_3/Xcode_14.3_beta_3.xip"
       },
       "notes" : {
@@ -14871,6 +15022,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7552997373,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_14.3_beta_2/Xcode_14.3_beta_2.xip"
       },
       "notes" : {
@@ -14959,6 +15111,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7542039389,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_14.3_beta/Xcode_14.3_beta.xip"
       },
       "notes" : {
@@ -15047,6 +15200,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7676134463,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_14.2/Xcode_14.2.xip"
       },
       "notes" : {
@@ -15135,6 +15289,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7676134463,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_14.2_Release_Candidate/Xcode_14.2_Release_Candidate.xip"
       },
       "notes" : {
@@ -15223,6 +15378,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7571812789,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_14.1/Xcode_14.1.xip"
       },
       "notes" : {
@@ -15311,6 +15467,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7571812789,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_14.1_Release_Candidate_2/Xcode_14.1_Release_Candidate_2.xip"
       },
       "notes" : {
@@ -15399,6 +15556,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7573076990,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_14.1_Release_Candidate/Xcode_14.1_Release_Candidate.xip"
       },
       "notes" : {
@@ -15487,6 +15645,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7600073343,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_14.1_beta_3/Xcode_14.1_beta_3.xip"
       },
       "notes" : {
@@ -15575,6 +15734,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7542658481,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_14.0.1/Xcode_14.0.1.xip"
       },
       "notes" : {
@@ -15663,6 +15823,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7543509043,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_14.1_beta_2/Xcode_14.1_beta_2.xip"
       },
       "notes" : {
@@ -15751,6 +15912,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7542658481,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_14.0.1_Release_Candidate/Xcode_14.0.1_Release_Candidate.xip"
       },
       "notes" : {
@@ -15839,6 +16001,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7517708864,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_14.1_beta/Xcode_14.1_beta.xip"
       },
       "notes" : {
@@ -15927,6 +16090,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7546175440,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_14/Xcode_14.xip"
       },
       "notes" : {
@@ -16015,6 +16179,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7546175440,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_14_Release_Candidate/Xcode_14_Release_Candidate.xip"
       },
       "notes" : {
@@ -16103,6 +16268,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7515647689,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_14_beta_6/Xcode_14_beta_6.xip"
       },
       "notes" : {
@@ -16191,6 +16357,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7515502049,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_14_beta_5/Xcode_14_beta_5.xip"
       },
       "notes" : {
@@ -16279,6 +16446,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7479953030,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_14_beta_4/Xcode_14_beta_4.xip"
       },
       "notes" : {
@@ -16367,6 +16535,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7516777822,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_14_beta_3/Xcode_14_beta_3.xip"
       },
       "notes" : {
@@ -16455,6 +16624,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7627153967,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_14_beta_2/Xcode_14_beta_2.xip"
       },
       "notes" : {
@@ -16543,6 +16713,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7815986384,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_14_beta/Xcode_14_beta.xip"
       },
       "notes" : {
@@ -16631,6 +16802,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 10783587696,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_13.4.1/Xcode_13.4.1.xip"
       },
       "notes" : {
@@ -16719,6 +16891,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 10784590885,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_13.4/Xcode_13.4.xip"
       },
       "notes" : {
@@ -16807,6 +16980,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 10784590885,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_13.4_Release_Candidate/Xcode_13.4_Release_Candidate.xip"
       },
       "notes" : {
@@ -16895,6 +17069,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 10838018895,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_13.3.1/Xcode_13.3.1.xip"
       },
       "notes" : {
@@ -16983,6 +17158,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 10829814724,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_13.3/Xcode_13.3.xip"
       },
       "notes" : {
@@ -17071,6 +17247,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 10829814724,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_13.3_Release_Candidate/Xcode_13.3_Release_Candidate.xip"
       },
       "notes" : {
@@ -17159,6 +17336,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 10813495628,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_13.3_beta_3/Xcode_13.3_beta_3.xip"
       },
       "notes" : {
@@ -17247,6 +17425,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 10790568479,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_13.3_beta_2/Xcode_13.3_beta_2.xip"
       },
       "notes" : {
@@ -17335,6 +17514,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 10768270270,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_13.3_beta/Xcode_13.3_beta.xip"
       },
       "notes" : {
@@ -17423,6 +17603,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 10747154610,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_13.2.1/Xcode_13.2.1.xip"
       },
       "notes" : {
@@ -17511,6 +17692,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 10747777272,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_13.2/Xcode_13.2.xip"
       },
       "notes" : {
@@ -17599,6 +17781,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 10747777272,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_13.2_Release_Candidate/Xcode_13.2_Release_Candidate.xip"
       },
       "notes" : {
@@ -17687,6 +17870,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 10752795003,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_13.2_beta_2/Xcode_13.2_beta_2.xip"
       },
       "notes" : {
@@ -17775,6 +17959,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 10718891811,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_13.2_beta/Xcode_13.2_beta.xip"
       },
       "notes" : {
@@ -17863,6 +18048,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 10583734507,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_13.1/Xcode_13.1.xip"
       },
       "notes" : {
@@ -17951,6 +18137,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 10583734507,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_13.1_Release_Candidate/Xcode_13.1_Release_Candidate.xip"
       },
       "notes" : {
@@ -18039,6 +18226,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 10584826269,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_13/Xcode_13.xip"
       },
       "notes" : {
@@ -18127,6 +18315,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 10584826269,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_13_Release_Candidate/Xcode_13_Release_Candidate.xip"
       },
       "notes" : {
@@ -18215,6 +18404,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 10374184069,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_13_beta_5/Xcode_13_beta_5.xip"
       },
       "notes" : {
@@ -18303,6 +18493,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 10389494578,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_13_beta_4/Xcode_13_beta_4.xip"
       },
       "notes" : {
@@ -18391,6 +18582,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 10544816010,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_13_beta_3/Xcode_13_beta3.xip"
       },
       "notes" : {
@@ -18479,6 +18671,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 10544121868,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_13_beta_3/Xcode_13_beta_3.xip"
       },
       "notes" : {
@@ -18567,6 +18760,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 12326722535,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_13_beta_2/Xcode_13_beta_2.xip"
       },
       "notes" : {
@@ -18655,6 +18849,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 12807783602,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_13_beta/Xcode_13_beta.xip"
       },
       "notes" : {
@@ -18743,6 +18938,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 11793805435,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_12.5.1/Xcode_12.5.1.xip"
       },
       "notes" : {
@@ -18831,6 +19027,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 11792740967,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_12.5/Xcode_12.5.xip"
       },
       "notes" : {
@@ -18919,6 +19116,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 11792740967,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_12.5_Release_Candidate/Xcode_12.5_Release_Candidate.xip"
       },
       "notes" : {
@@ -19007,6 +19205,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 11759734759,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_12.5_beta_3/Xcode_12.5_beta_3.xip"
       },
       "notes" : {
@@ -19095,6 +19294,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 11757120121,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_12.5_beta_2/Xcode_12.5_beta_2.xip"
       },
       "notes" : {
@@ -19183,6 +19383,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 11872421094,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_12.5_beta/Xcode_12.5_beta.xip"
       },
       "notes" : {
@@ -19271,6 +19472,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 11655535601,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_12.4/Xcode_12.4.xip"
       },
       "notes" : {
@@ -19359,6 +19561,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 11655535601,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_12.4_Release_Candidate/Xcode_12.4_Release_Candidate.xip"
       },
       "notes" : {
@@ -19447,6 +19650,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 11632302760,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_12.3/Xcode_12.3.xip"
       },
       "notes" : {
@@ -19535,6 +19739,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 11632302760,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_12.3_Release_Candidate/Xcode_12.3_Release_Candidate.xip"
       },
       "notes" : {
@@ -19623,6 +19828,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 11572248770,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_12.3_beta/Xcode_12.3_beta.xip"
       },
       "notes" : {
@@ -19711,6 +19917,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 11429769178,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_12.2/Xcode_12.2.xip"
       },
       "notes" : {
@@ -19799,6 +20006,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 11428618390,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_12.2_Release_Candidate/Xcode_12.2_Release_Candidate.xip"
       },
       "notes" : {
@@ -19887,6 +20095,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 11456977862,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_12.1.1_Release_Candidate/Xcode_12.1.1_Release_Candidate.xip"
       },
       "notes" : {
@@ -19975,6 +20184,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 11308399439,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_12.1/Xcode_12.1.xip"
       },
       "notes" : {
@@ -20063,6 +20273,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 11308399439,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_12.1_GM_seed/Xcode_12.1_GM_seed.xip"
       },
       "notes" : {
@@ -20151,6 +20362,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 11413927871,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_12.2_beta_3/Xcode_12.2_beta_3.xip"
       },
       "notes" : {
@@ -20239,6 +20451,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 11253768273,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_12.2_beta_2/Xcode_12.2_beta_2.xip"
       },
       "notes" : {
@@ -20327,6 +20540,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 11210638916,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_12.0.1/Xcode_12.0.1.xip"
       },
       "notes" : {
@@ -20415,6 +20629,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 11209653545,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_12/Xcode_12.xip"
       },
       "notes" : {
@@ -20503,6 +20718,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 11185412181,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_12.2_beta/Xcode_12.2_beta.xip"
       },
       "notes" : {
@@ -20591,6 +20807,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 11209653545,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_12_GM_seed/Xcode_12_GM_seed.xip"
       },
       "notes" : {
@@ -20679,6 +20896,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 11034804018,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_12_beta_6/Xcode_12_beta_6.xip"
       },
       "notes" : {
@@ -20767,6 +20985,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 11023984384,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_12_beta_5/Xcode_12_beta_5.xip"
       },
       "notes" : {
@@ -20855,6 +21074,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 10938597383,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_12_beta_4/Xcode_12_beta_4.xip"
       },
       "notes" : {
@@ -20943,6 +21163,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 10966021639,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_12_beta_3/Xcode_12_beta_3.xip"
       },
       "notes" : {
@@ -21031,6 +21252,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 5977057053,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_12_for_macOS_Universal_Apps_beta_2/Xcode_12_for_macOS_Universal_Apps_beta_2.xip"
       },
       "notes" : {
@@ -21101,6 +21323,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 9479264560,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_12_beta_2/Xcode_12_beta_2.xip"
       },
       "notes" : {
@@ -21189,6 +21412,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 6146839721,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_12_for_macOS_Universal_Apps_beta/Xcode_12_for_macOS_Universal_Apps_beta.xip"
       },
       "notes" : {
@@ -21259,6 +21483,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 9727104151,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_12_beta/Xcode_12_beta.xip"
       },
       "notes" : {
@@ -21347,6 +21572,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 8150585507,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_11.7/Xcode_11.7.xip"
       },
       "notes" : {
@@ -21435,6 +21661,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 8150585507,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_11.7_beta/Xcode_11.7_beta.xip"
       },
       "notes" : {
@@ -21523,6 +21750,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 8148095139,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_11.6/Xcode_11.6.xip"
       },
       "notes" : {
@@ -21611,6 +21839,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 8148226209,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_11.6_beta/Xcode_11.6_beta.xip"
       },
       "notes" : {
@@ -21699,6 +21928,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 8124240037,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_11.5/Xcode_11.5.xip"
       },
       "notes" : {
@@ -21787,6 +22017,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 8124240037,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_11.5_GM_Seed/Xcode_11.5_GM_Seed.xip"
       },
       "notes" : {
@@ -21875,6 +22106,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 8123584674,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_11.5_beta_2/Xcode_11.5_beta_2.xip"
       },
       "notes" : {
@@ -21963,6 +22195,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 8122863782,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_11.5_beta/Xcode_11.5_beta.xip"
       },
       "notes" : {
@@ -22051,6 +22284,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 8108773540,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_11.4.1/Xcode_11.4.1.xip"
       },
       "notes" : {
@@ -22139,6 +22373,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 8111919274,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_11.4/Xcode_11.4.xip"
       },
       "notes" : {
@@ -22227,6 +22462,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 8102285476,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_11.4_beta_3/Xcode_11.4_beta_3.xip"
       },
       "notes" : {
@@ -22315,6 +22551,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 8057131168,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_11.4_beta_2/Xcode_11.4_beta_2.xip"
       },
       "notes" : {
@@ -22403,6 +22640,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 8040943774,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_11.4_beta/Xcode_11.4_beta.xip"
       },
       "notes" : {
@@ -22491,6 +22729,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7843352719,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_11.3.1/Xcode_11.3.1.xip"
       },
       "notes" : {
@@ -22579,6 +22818,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7845187734,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_11.3/Xcode_11.3.xip"
       },
       "notes" : {
@@ -22667,6 +22907,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7831687317,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_11.3_beta/Xcode_11.3_beta.xip"
       },
       "notes" : {
@@ -22755,6 +22996,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7821856908,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_11.2.1/Xcode_11.2.1.xip"
       },
       "notes" : {
@@ -22843,6 +23085,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7822250127,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_11.2.1_GM_Seed/Xcode_11.2.1_GM_Seed.xip"
       },
       "notes" : {
@@ -22931,6 +23174,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7821856919,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_11.2/Xcode_11.2.xip"
       },
       "notes" : {
@@ -23019,6 +23263,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7805079698,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_11.2_beta_2/Xcode_11.2_beta_2.xip"
       },
       "notes" : {
@@ -23107,6 +23352,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7675842712,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_11.1/Xcode_11.1.xip"
       },
       "notes" : {
@@ -23195,6 +23441,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7764643981,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_11.2_beta/Xcode_11.2_beta.xip"
       },
       "notes" : {
@@ -23283,6 +23530,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7675842712,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_11.1_GM_Seed/Xcode_11.1_GM_Seed.xip"
       },
       "notes" : {
@@ -23371,6 +23619,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7666994391,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_11/Xcode_11.xip"
       },
       "notes" : {
@@ -23459,6 +23708,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7666994391,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_11_GM_Seed_2/Xcode_11_GM_Seed_2.xip"
       },
       "notes" : {
@@ -23547,6 +23797,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7666666713,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_11_GM_Seed/Xcode_11_GM_Seed.xip"
       },
       "notes" : {
@@ -23635,6 +23886,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7536839899,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_11_Beta_7/Xcode_11_Beta_7.xip"
       },
       "notes" : {
@@ -23723,6 +23975,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7536577764,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_11_Beta_6/Xcode_11_Beta_6.xip"
       },
       "notes" : {
@@ -23811,6 +24064,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7525698778,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_11_Beta_5/Xcode_11_Beta_5.xip"
       },
       "notes" : {
@@ -23899,6 +24153,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7621053661,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_11_Beta_4/Xcode_11_Beta_4.xip"
       },
       "notes" : {
@@ -23987,6 +24242,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7765101787,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_11_Beta_3/Xcode_11_Beta_3.xip"
       },
       "notes" : {
@@ -24075,6 +24331,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7688490200,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_11_Beta_2/Xcode_11_Beta_2.xip"
       },
       "notes" : {
@@ -24163,6 +24420,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 7655460061,
         "url" : "https://download.developer.apple.com/WWDC_2019/Xcode_11_Beta/Xcode_11_Beta.xip"
       },
       "notes" : {
@@ -24251,6 +24509,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 6044005625,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_10.3/Xcode_10.3.xip"
       },
       "notes" : {
@@ -24339,6 +24598,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 6055660727,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_10.2.1/Xcode_10.2.1.xip"
       },
       "notes" : {
@@ -24427,6 +24687,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 6055726262,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_10.2/Xcode_10.2.xip"
       },
       "notes" : {
@@ -24515,6 +24776,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 6034558132,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_10.2_beta_4/Xcode_10.2_beta_4.xip"
       },
       "notes" : {
@@ -24603,6 +24865,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 6187650231,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_10.2_Beta_3/Xcode_10.2_Beta_3.xip"
       },
       "notes" : {
@@ -24691,6 +24954,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 6153309363,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_10.2_Beta_2/Xcode_10.2_Beta_2.xip"
       },
       "notes" : {
@@ -24779,6 +25043,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 6148328625,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_10.2_beta/Xcode_10.2_beta.xip"
       },
       "notes" : {
@@ -24867,6 +25132,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 6047730870,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_10.1/Xcode_10.1.xip"
       },
       "notes" : {
@@ -24955,6 +25221,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 5950979247,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_10.1_Beta_3/Xcode_10.1_Beta_3.xip"
       },
       "notes" : {
@@ -25043,6 +25310,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 5955751100,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_10.1_Beta_2/Xcode_10.1_Beta_2.xip"
       },
       "notes" : {
@@ -25131,6 +25399,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 5913668792,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_10.1_Beta/Xcode_10.1_Beta.xip"
       },
       "notes" : {
@@ -25219,6 +25488,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 5876903092,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_10/Xcode_10.xip"
       },
       "notes" : {
@@ -25307,6 +25577,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 5876542641,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_10_GM_seed/Xcode_10_GM_seed.xip"
       }
     },
@@ -25392,6 +25663,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 5355568307,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_10_Beta_6/Xcode_10_Beta_6.xip"
       },
       "notes" : {
@@ -25480,6 +25752,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 5571919065,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_10_beta_5/Xcode_10_beta_5.xip"
       },
       "notes" : {
@@ -25568,6 +25841,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 5584936154,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_10_beta_4/Xcode_10_beta_4.xip"
       },
       "notes" : {
@@ -25656,6 +25930,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 5627206876,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_10_beta_3/Xcode_10_beta_3.dmg"
       },
       "notes" : {
@@ -25744,6 +26019,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 5635116250,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_10_Beta_2/Xcode_10_Beta_2.xip"
       },
       "notes" : {
@@ -25832,6 +26108,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 5739117785,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_10_Beta/Xcode_10_Beta.xip"
       },
       "notes" : {
@@ -25920,6 +26197,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 5271270648,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_9.4.1/Xcode_9.4.1.xip"
       },
       "notes" : {
@@ -26008,6 +26286,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 5271108831,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_9.4/Xcode_9.4.xip"
       },
       "notes" : {
@@ -26096,6 +26375,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 5262925026,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_9.4_beta_2/Xcode_9.4_beta_2.xip"
       },
       "notes" : {
@@ -26184,6 +26464,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 5260307675,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_9.4_beta/Xcode_9.4_beta.xip"
       },
       "notes" : {
@@ -26272,6 +26553,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 5235006688,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_9.3.1/Xcode_9.3.1.xip"
       },
       "notes" : {
@@ -26360,6 +26642,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 5235010787,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_9.3/Xcode_9.3.xip"
       },
       "notes" : {
@@ -26448,6 +26731,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 5538868446,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_9.3_beta_4/Xcode_9.3_beta_4.xip"
       }
     },
@@ -26529,6 +26813,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 5548453093,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_9.3_beta_3/Xcode_9.3_beta_3.xip"
       }
     },
@@ -26610,6 +26895,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 5519396065,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_9.3_beta_2/Xcode_9.3_beta_2.xip"
       }
     },
@@ -26691,6 +26977,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 5511941343,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_9.3_beta/Xcode_9.3_beta.xip"
       }
     },
@@ -26772,6 +27059,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 5478644961,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_9.2/Xcode_9.2.xip"
       },
       "notes" : {
@@ -26856,6 +27144,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 5472226528,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_9.2_Beta_2/Xcode_9.2_Beta_2.xip"
       }
     },
@@ -26937,6 +27226,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 5475319009,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_9.2_Beta/Xcode_9.2_Beta.xip"
       }
     },
@@ -27018,6 +27308,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 5442772192,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_9.1/Xcode_9.1.xip"
       },
       "notes" : {
@@ -27102,6 +27393,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 5442843891,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_9.0.1/Xcode_9.0.1.xip"
       },
       "notes" : {
@@ -27186,6 +27478,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 5433396446,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_9.1_beta_2/Xcode_9.1_beta2.xip"
       }
     },
@@ -27267,6 +27560,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 5455453408,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_9.1_beta/Xcode_9.1_beta.xip"
       }
     },
@@ -27348,6 +27642,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 5370313953,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_9/Xcode_9.xip"
       },
       "notes" : {
@@ -27750,6 +28045,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 4517010666,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_8.3.3/Xcode_8.3.3.xip"
       },
       "notes" : {
@@ -27834,6 +28130,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 4488391909,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_8.3.2/Xcode_8.3.2.xip"
       },
       "notes" : {
@@ -27918,6 +28215,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 4495662305,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_8.3.1/Xcode_8.3.1.xip"
       },
       "notes" : {
@@ -28002,6 +28300,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 4499938533,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_8.3/Xcode_8.3.xip"
       },
       "notes" : {
@@ -28359,6 +28658,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 4521385190,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_8.2.1/Xcode_8.2.1.xip"
       },
       "notes" : {
@@ -28451,6 +28751,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 4521217251,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_8.2/Xcode_8.2.xip"
       },
       "notes" : {
@@ -28649,6 +28950,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 4441292005,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_8.1/Xcode_8.1.xip"
       },
       "notes" : {
@@ -28953,6 +29255,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 4409982185,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_8/Xcode_8.xip"
       },
       "notes" : {
@@ -29416,6 +29719,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 5202388728,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_7.3.1/Xcode_7.3.1.dmg"
       },
       "notes" : {
@@ -29561,6 +29865,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 5199845256,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_7.3/Xcode_7.3.dmg"
       },
       "notes" : {
@@ -29812,6 +30117,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 4733690222,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_7.2.1/Xcode_7.2.1.dmg"
       },
       "notes" : {
@@ -30010,6 +30316,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 4733718212,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_7.2/Xcode_7.2.dmg"
       },
       "notes" : {
@@ -30074,6 +30381,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 4616944303,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_7.1.1/Xcode_7.1.1.dmg"
       },
       "notes" : {
@@ -30378,6 +30686,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 4617042305,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_7.1/Xcode_7.1.dmg"
       },
       "notes" : {
@@ -30523,6 +30832,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3847783905,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_7.0.1/Xcode_7.0.1.dmg"
       },
       "notes" : {
@@ -30660,6 +30970,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3846389102,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_7/Xcode_7.dmg"
       },
       "notes" : {
@@ -31142,6 +31453,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2804514980,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_6.4/Xcode_6.4.dmg"
       },
       "notes" : {
@@ -31267,6 +31579,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2768602015,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_6.3.2/Xcode_6.3.2.dmg"
       },
       "notes" : {
@@ -31387,6 +31700,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2766551469,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_6.3.1/Xcode_6.3.1.dmg"
       },
       "notes" : {
@@ -31488,6 +31802,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2766981471,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_6.3/Xcode_6.3.dmg"
       },
       "notes" : {
@@ -31608,6 +31923,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2778059898,
         "url" : "https://download.developer.apple.com/Developer_Tools/Xcode_6.2/Xcode_6.2.dmg"
       },
       "notes" : {
@@ -31804,6 +32120,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2689510545,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_6.1.1/xcode_6.1.1.dmg"
       },
       "notes" : {
@@ -31924,6 +32241,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2689399690,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_6.1/56841_xcode_6.1.dmg"
       },
       "notes" : {
@@ -32020,6 +32338,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2620630196,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_6.0.1/xcode_6.0.1.dmg"
       },
       "notes" : {
@@ -32263,6 +32582,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2285917493,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_5.1.1/xcode_5.1.1.dmg"
       },
       "notes" : {
@@ -32312,6 +32632,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2286987512,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_5.1/xcode_5.1.dmg"
       },
       "notes" : {
@@ -32456,6 +32777,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2195476273,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_5.0.2/xcode_5.0.2.dmg"
       },
       "notes" : {
@@ -32505,6 +32827,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2194212232,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_5.0.1/xcode_5.0.1.dmg"
       },
       "notes" : {
@@ -32573,6 +32896,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2046959503,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_5/xcode_5.dmg"
       },
       "notes" : {
@@ -32764,6 +33088,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 1723816316,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_4.6.3/xcode4630916281a.dmg"
       },
       "notes" : {
@@ -32846,6 +33171,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 1723664346,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_4.6.2/xcode4620419895a.dmg"
       },
       "notes" : {
@@ -32928,6 +33254,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 1723812415,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_4.6.1/xcode4610419628a.dmg"
       },
       "notes" : {
@@ -33010,6 +33337,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 1723665548,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_4.6/xcode460417218a.dmg"
       },
       "notes" : {
@@ -33264,6 +33592,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 1674382124,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_4.5.2/xcode4520418508a.dmg"
       },
       "notes" : {
@@ -33346,6 +33675,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 1672022344,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_4.5.1/xcode4510417539a.dmg"
       },
       "notes" : {
@@ -33428,6 +33758,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 1671716725,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_4.5/xcode_4.5.dmg"
       },
       "notes" : {
@@ -33510,6 +33841,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 1941984445,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_4.4.1/xcode_4.4.1_6938145.dmg"
       },
       "notes" : {
@@ -33764,6 +34096,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 1975427679,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_4.3.3_for_lion/xcode_4.3.3_for_lion.dmg"
       }
     },
@@ -33819,6 +34152,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 1981944415,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_4.3.2/xcode_432_lion.dmg"
       }
     },
@@ -33884,6 +34218,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 1941976253,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_4.4_21362/xcode446938108a.dmg"
       },
       "notes" : {
@@ -33952,6 +34287,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 1591796004,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_4.3.1_for_lion_21267/xcode_431_lion.dmg"
       }
     },
@@ -34046,6 +34382,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 1507343939,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_4.3_for_lion_21266/xcode_43_lion.dmg"
       },
       "notes" : {
@@ -34144,6 +34481,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 1807220808,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_4.2.1_for_lion_21265/installxcode_421_lion.dmg"
       }
     },
@@ -34209,6 +34547,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 1807251365,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_4.2_for_lion_21264/installxcode_42_lion.dmg"
       },
       "notes" : {
@@ -34277,6 +34616,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 1761397888,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_4.2_for_snow_leopard/xcode_4.2_for_snow_leopard.dmg"
       },
       "notes" : {
@@ -34354,6 +34694,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 4645556106,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_4.1_for_snow_leopard_21110/xcode_4.1_for_snow_leopard.dmg"
       },
       "notes" : {
@@ -34421,6 +34762,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3175033467,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_4.1_for_lion_21263/installxcode_41_lion.dmg"
       }
     },
@@ -34492,6 +34834,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 4608009154,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_4.0.2_and_ios_sdk_4.3/xcode_4.0.2_and_ios_sdk_4.3.dmg"
       },
       "notes" : {
@@ -34522,6 +34865,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 4607939522,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_4.0.1_and_ios_sdk_4.3/xcode_4.0.1_and_ios_sdk_4.3.dmg"
       },
       "notes" : {
@@ -34596,6 +34940,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 4597154754,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_4_and_ios_sdk_4.3__final/xcode_4_and_ios_sdk_4.3__final.dmg"
       },
       "notes" : {
@@ -34670,6 +35015,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 4443150993,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_3.2.6_and_ios_sdk_4.3__final/xcode_3.2.6_and_ios_sdk_4.3.dmg"
       },
       "notes" : {
@@ -34754,6 +35100,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3782241266,
         "url" : "https://download.developer.apple.com/ios/ios_sdk_4.2__final/xcode_3.2.5_and_ios_sdk_4.2_final.dmg"
       },
       "notes" : {
@@ -34838,6 +35185,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 3154281265,
         "url" : "https://download.developer.apple.com/ios/ios_sdk_4.1__final/xcode_3.2.4_and_ios_sdk_4.1.dmg"
       },
       "notes" : {
@@ -34928,6 +35276,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2675189630,
         "url" : "https://download.developer.apple.com/ios/ios_sdk_4.0.2__final/xcode_3.2.3_and_ios_sdk_4.0.2.dmg"
       }
     },
@@ -35014,6 +35363,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 2446068106,
         "url" : "https://download.developer.apple.com/ios/ios_sdk_4.0.1__final/xcode_3.2.3_and_ios_sdk_4.0.1.dmg"
       },
       "notes" : {
@@ -35060,6 +35410,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 780887329,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_3.2.2_developer_tools_beta_20728/xcode322_2148_developerdvd.dmg"
       },
       "notes" : {
@@ -35135,6 +35486,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 787658017,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_3.2.1_developer_tools/xcode321_10m2003_developerdvd.dmg"
       },
       "notes" : {
@@ -35200,6 +35552,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 785073678,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_3.2/xcode3210a432.dmg"
       },
       "notes" : {
@@ -35287,6 +35640,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 1041278004,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_3.1.4_developer_tools/xcode314_2809_developerdvd.dmg"
       },
       "notes" : {
@@ -35317,6 +35671,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 1042994110,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_3.1.3_developer_tools/xcode313_2736_developerdvd.dmg"
       },
       "notes" : {
@@ -35357,6 +35712,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 1044222792,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_3.1.2_developer_tools/xcode312_2621_developerdvd.dmg"
       },
       "notes" : {
@@ -35387,6 +35743,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 1058505780,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_3.1.1_developer_tools_preview_1/xcode311_9m2517_developerdvd.dmg"
       },
       "notes" : {
@@ -35417,6 +35774,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 1111753662,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_3.1_developer_tools/xcode31_2199_developerdvd.dmg"
       },
       "notes" : {
@@ -35447,6 +35805,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 1249928008,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_3.0/xcode_3.0.dmg"
       },
       "notes" : {
@@ -35518,6 +35877,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 946768492,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_2.5_developer_tools/xcode25_8m2558_developerdvd.dmg"
       },
       "notes" : {
@@ -35548,6 +35908,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 968079156,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_2.4.1/xcode_2.4.1_8m1910_6936315.dmg"
       },
       "notes" : {
@@ -35578,6 +35939,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 983820084,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_2.4/xcode_2.4_8k1079_6936199.dmg"
       },
       "notes" : {
@@ -35608,6 +35970,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 959543092,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_2.3/xcode_2.3_8m1780_oz693620813.dmg"
       },
       "notes" : {
@@ -35638,6 +36001,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 863467316,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_tools_2.2.1/xcode_2.2.1_8g1165_018213632.dmg"
       },
       "notes" : {
@@ -35747,6 +36111,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 390483551,
         "url" : "https://download.developer.apple.com/Developer_Tools/xcode_v1.5/xcode_tools_1.5_cd.dmg.bin"
       },
       "notes" : {
@@ -35826,6 +36191,7 @@
     },
     "links" : {
       "download" : {
+        "size" : 612428171,
         "url" : "https://download.developer.apple.com/Mac_OS_X/Mac_OS_X_10.3_Build_7B85/7B85_Xcode_CD.dmg"
       }
     },
